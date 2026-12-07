@@ -1,0 +1,666 @@
+[
+  {
+    "id": "word-1",
+    "kind": "word",
+    "match": "delve",
+    "tell": "AI favorite word",
+    "plain_instead": "look at"
+  },
+  {
+    "id": "word-2",
+    "kind": "word",
+    "match": "delves",
+    "tell": "AI favorite word"
+  },
+  {
+    "id": "word-3",
+    "kind": "word",
+    "match": "delving",
+    "tell": "AI favorite word"
+  },
+  {
+    "id": "word-4",
+    "kind": "word",
+    "match": "fascinating",
+    "tell": "AI favorite word",
+    "plain_instead": "(cut it)"
+  },
+  {
+    "id": "word-5",
+    "kind": "word",
+    "match": "crucial",
+    "tell": "AI favorite word",
+    "plain_instead": "important, or cut it"
+  },
+  {
+    "id": "word-6",
+    "kind": "word",
+    "match": "vital",
+    "tell": "AI favorite word",
+    "plain_instead": "needed"
+  },
+  {
+    "id": "word-7",
+    "kind": "word",
+    "match": "tapestry",
+    "tell": "AI favorite word",
+    "plain_instead": "(cut it)"
+  },
+  {
+    "id": "word-8",
+    "kind": "word",
+    "match": "realm",
+    "tell": "AI favorite word",
+    "plain_instead": "area"
+  },
+  {
+    "id": "word-9",
+    "kind": "word",
+    "match": "embark",
+    "tell": "AI favorite word",
+    "plain_instead": "start"
+  },
+  {
+    "id": "word-10",
+    "kind": "word",
+    "match": "unleash",
+    "tell": "AI favorite word",
+    "plain_instead": "use"
+  },
+  {
+    "id": "word-11",
+    "kind": "word",
+    "match": "unlock",
+    "tell": "AI favorite word",
+    "plain_instead": "find"
+  },
+  {
+    "id": "word-12",
+    "kind": "word",
+    "match": "journey",
+    "tell": "AI favorite word",
+    "plain_instead": "trip, or cut it"
+  },
+  {
+    "id": "word-13",
+    "kind": "word",
+    "match": "intricate",
+    "tell": "AI favorite word",
+    "plain_instead": "detailed"
+  },
+  {
+    "id": "word-14",
+    "kind": "word",
+    "match": "pivotal",
+    "tell": "AI favorite word",
+    "plain_instead": "important"
+  },
+  {
+    "id": "word-15",
+    "kind": "word",
+    "match": "seamless",
+    "tell": "AI favorite word"
+  },
+  {
+    "id": "word-16",
+    "kind": "word",
+    "match": "seamlessly",
+    "tell": "AI favorite word"
+  },
+  {
+    "id": "word-17",
+    "kind": "word",
+    "match": "robust",
+    "tell": "AI favorite word",
+    "plain_instead": "strong"
+  },
+  {
+    "id": "word-18",
+    "kind": "word",
+    "match": "leverage",
+    "tell": "AI favorite word",
+    "plain_instead": "use"
+  },
+  {
+    "id": "word-19",
+    "kind": "word",
+    "match": "foster",
+    "tell": "AI favorite word",
+    "plain_instead": "build"
+  },
+  {
+    "id": "word-20",
+    "kind": "word",
+    "match": "testament",
+    "tell": "AI favorite word"
+  },
+  {
+    "id": "word-21",
+    "kind": "word",
+    "match": "showcase",
+    "tell": "AI favorite word",
+    "plain_instead": "show"
+  },
+  {
+    "id": "word-22",
+    "kind": "word",
+    "match": "elevate",
+    "tell": "AI favorite word",
+    "plain_instead": "raise"
+  },
+  {
+    "id": "word-23",
+    "kind": "word",
+    "match": "empower",
+    "tell": "AI favorite word"
+  },
+  {
+    "id": "word-24",
+    "kind": "word",
+    "match": "harness",
+    "tell": "AI favorite word",
+    "plain_instead": "use"
+  },
+  {
+    "id": "word-25",
+    "kind": "word",
+    "match": "unravel",
+    "tell": "AI favorite word",
+    "plain_instead": "figure out"
+  },
+  {
+    "id": "word-26",
+    "kind": "word",
+    "match": "captivating",
+    "tell": "AI favorite word"
+  },
+  {
+    "id": "word-27",
+    "kind": "word",
+    "match": "intriguing",
+    "tell": "AI favorite word"
+  },
+  {
+    "id": "word-28",
+    "kind": "word",
+    "match": "remarkable",
+    "tell": "AI favorite word"
+  },
+  {
+    "id": "word-29",
+    "kind": "word",
+    "match": "incredible",
+    "tell": "AI favorite word"
+  },
+  {
+    "id": "word-30",
+    "kind": "word",
+    "match": "amazing",
+    "tell": "AI favorite word"
+  },
+  {
+    "id": "word-31",
+    "kind": "word",
+    "match": "awesome",
+    "tell": "AI favorite word"
+  },
+  {
+    "id": "word-32",
+    "kind": "word",
+    "match": "exciting",
+    "tell": "AI favorite word"
+  },
+  {
+    "id": "word-33",
+    "kind": "word",
+    "match": "wonderful",
+    "tell": "AI favorite word"
+  },
+  {
+    "id": "word-34",
+    "kind": "word",
+    "match": "marvel",
+    "tell": "AI favorite word"
+  },
+  {
+    "id": "word-35",
+    "kind": "word",
+    "match": "mysteries",
+    "tell": "AI favorite word"
+  },
+  {
+    "id": "word-36",
+    "kind": "word",
+    "match": "mysterious",
+    "tell": "AI favorite word"
+  },
+  {
+    "id": "word-37",
+    "kind": "word",
+    "match": "magical",
+    "tell": "AI favorite word"
+  },
+  {
+    "id": "word-38",
+    "kind": "word",
+    "match": "superpower",
+    "tell": "AI favorite word"
+  },
+  {
+    "id": "word-39",
+    "kind": "word",
+    "match": "adventure",
+    "tell": "AI favorite word"
+  },
+  {
+    "id": "word-40",
+    "kind": "word",
+    "match": "embrace",
+    "tell": "AI favorite word"
+  },
+  {
+    "id": "word-41",
+    "kind": "word",
+    "match": "vibrant",
+    "tell": "AI favorite word"
+  },
+  {
+    "id": "word-42",
+    "kind": "word",
+    "match": "bustling",
+    "tell": "AI favorite word"
+  },
+  {
+    "id": "word-43",
+    "kind": "word",
+    "match": "nestled",
+    "tell": "AI favorite word"
+  },
+  {
+    "id": "word-44",
+    "kind": "word",
+    "match": "myriad",
+    "tell": "AI favorite word",
+    "plain_instead": "many"
+  },
+  {
+    "id": "word-45",
+    "kind": "word",
+    "match": "plethora",
+    "tell": "AI favorite word",
+    "plain_instead": "many"
+  },
+  {
+    "id": "word-46",
+    "kind": "word",
+    "match": "multifaceted",
+    "tell": "AI favorite word"
+  },
+  {
+    "id": "word-47",
+    "kind": "word",
+    "match": "meticulous",
+    "tell": "AI favorite word",
+    "plain_instead": "careful"
+  },
+  {
+    "id": "word-48",
+    "kind": "word",
+    "match": "meticulously",
+    "tell": "AI favorite word"
+  },
+  {
+    "id": "word-49",
+    "kind": "word",
+    "match": "furthermore",
+    "tell": "AI favorite word",
+    "plain_instead": "also"
+  },
+  {
+    "id": "word-50",
+    "kind": "word",
+    "match": "moreover",
+    "tell": "AI favorite word",
+    "plain_instead": "also"
+  },
+  {
+    "id": "word-51",
+    "kind": "word",
+    "match": "additionally",
+    "tell": "AI favorite word",
+    "plain_instead": "also"
+  },
+  {
+    "id": "word-52",
+    "kind": "word",
+    "match": "notably",
+    "tell": "AI favorite word"
+  },
+  {
+    "id": "word-53",
+    "kind": "word",
+    "match": "ultimately",
+    "tell": "AI favorite word"
+  },
+  {
+    "id": "word-54",
+    "kind": "word",
+    "match": "essentially",
+    "tell": "AI favorite word"
+  },
+  {
+    "id": "word-55",
+    "kind": "word",
+    "match": "truly",
+    "tell": "AI favorite word"
+  },
+  {
+    "id": "word-56",
+    "kind": "word",
+    "match": "indeed",
+    "tell": "AI favorite word"
+  },
+  {
+    "id": "word-57",
+    "kind": "word",
+    "match": "invaluable",
+    "tell": "AI favorite word",
+    "plain_instead": "useful"
+  },
+  {
+    "id": "word-58",
+    "kind": "word",
+    "match": "paramount",
+    "tell": "AI favorite word",
+    "plain_instead": "important"
+  },
+  {
+    "id": "word-59",
+    "kind": "word",
+    "match": "profound",
+    "tell": "AI favorite word"
+  },
+  {
+    "id": "word-60",
+    "kind": "word",
+    "match": "endeavor",
+    "tell": "AI favorite word",
+    "plain_instead": "task"
+  },
+  {
+    "id": "word-61",
+    "kind": "word",
+    "match": "ever-evolving",
+    "tell": "AI favorite word"
+  },
+  {
+    "id": "word-62",
+    "kind": "word",
+    "match": "game-changer",
+    "tell": "AI favorite word"
+  },
+  {
+    "id": "word-63",
+    "kind": "word",
+    "match": "cutting-edge",
+    "tell": "AI favorite word"
+  },
+  {
+    "id": "word-64",
+    "kind": "word",
+    "match": "transformative",
+    "tell": "AI favorite word"
+  },
+  {
+    "id": "word-65",
+    "kind": "word",
+    "match": "supercharge",
+    "tell": "AI favorite word"
+  },
+  {
+    "id": "word-66",
+    "kind": "word",
+    "match": "explore",
+    "tell": "AI favorite word",
+    "regex": "\\bexplor(e|es|ed|ing|ation|ations)\\b",
+    "plain_instead": "look at, test, find out"
+  },
+  {
+    "id": "word-67",
+    "kind": "word",
+    "match": "dive into",
+    "tell": "AI favorite word",
+    "regex": "\\b(dive|diving|dives) (into|deeper|in)\\b",
+    "plain_instead": "study"
+  },
+  {
+    "id": "phrase-68",
+    "kind": "phrase",
+    "match": "deep dive",
+    "tell": "AI stock phrase"
+  },
+  {
+    "id": "phrase-69",
+    "kind": "phrase",
+    "match": "in today's world",
+    "tell": "AI stock phrase",
+    "regex": "\\bin today['’]s (world|society)\\b"
+  },
+  {
+    "id": "phrase-70",
+    "kind": "phrase",
+    "match": "it's important to note",
+    "tell": "AI hedge phrase",
+    "regex": "\\bit['’]?s? (is )?important to (note|remember|understand)\\b"
+  },
+  {
+    "id": "phrase-71",
+    "kind": "phrase",
+    "match": "it is worth noting",
+    "tell": "AI hedge phrase",
+    "regex": "\\b(it is|it's) worth (noting|mentioning)\\b"
+  },
+  {
+    "id": "phrase-72",
+    "kind": "phrase",
+    "match": "plays a key role",
+    "tell": "AI stock phrase",
+    "regex": "\\bplays? an? (key|crucial|vital|important|pivotal|central) role\\b"
+  },
+  {
+    "id": "phrase-73",
+    "kind": "phrase",
+    "match": "the world of",
+    "tell": "AI stock phrase",
+    "regex": "\\bthe (wonderful |amazing |fascinating )?world of\\b"
+  },
+  {
+    "id": "phrase-74",
+    "kind": "phrase",
+    "match": "the magic of",
+    "tell": "AI stock phrase",
+    "regex": "\\bthe (magic|beauty|wonder|mystery|secrets) of\\b"
+  },
+  {
+    "id": "phrase-75",
+    "kind": "phrase",
+    "match": "think like a scientist",
+    "tell": "cheerful coaching phrase",
+    "regex": "\\bthink like a (real )?scientist\\b"
+  },
+  {
+    "id": "phrase-76",
+    "kind": "phrase",
+    "match": "young scientists",
+    "tell": "cheerful address to students",
+    "regex": "\\b(young|budding|future|junior) (scientists?|scientist|explorers?|researchers?)\\b"
+  },
+  {
+    "id": "phrase-77",
+    "kind": "phrase",
+    "match": "great job",
+    "tell": "encouragement",
+    "regex": "\\b(great|good|nice) (job|work|luck)\\b"
+  },
+  {
+    "id": "phrase-78",
+    "kind": "phrase",
+    "match": "have fun",
+    "tell": "encouragement",
+    "regex": "\\b(have fun|happy learning|you['’]ve got this|you got this|you can do it)\\b"
+  },
+  {
+    "id": "phrase-79",
+    "kind": "phrase",
+    "match": "get ready",
+    "tell": "chatty opener",
+    "regex": "\\b(get ready|are you ready|ready to)\\b"
+  },
+  {
+    "id": "phrase-80",
+    "kind": "phrase",
+    "match": "let's",
+    "tell": "chatty opener",
+    "regex": "\\blet['’]s\\b|\\blet us\\b"
+  },
+  {
+    "id": "opener-81",
+    "kind": "opener",
+    "match": "Imagine",
+    "tell": "AI opener",
+    "regex": "(^|[.!?]\\s+)(imagine|picture this|picture yourself)\\b"
+  },
+  {
+    "id": "opener-82",
+    "kind": "opener",
+    "match": "Have you ever wondered",
+    "tell": "AI opener",
+    "regex": "\\b(have you ever (wondered|thought|noticed|asked)|did you know|ever wonder)\\b"
+  },
+  {
+    "id": "opener-83",
+    "kind": "opener",
+    "match": "In this assignment",
+    "tell": "AI framing sentence",
+    "regex": "\\bin this (assignment|activity|lab|worksheet|lesson|task|quiz|investigation), (you|we)\\b"
+  },
+  {
+    "id": "opener-84",
+    "kind": "opener",
+    "match": "Welcome",
+    "tell": "AI opener",
+    "regex": "(^|[.!?]\\s+)welcome\\b"
+  },
+  {
+    "id": "opener-85",
+    "kind": "opener",
+    "match": "Great question",
+    "tell": "AI opener",
+    "regex": "\\bgreat question\\b"
+  },
+  {
+    "id": "closer-86",
+    "kind": "closer",
+    "match": "In conclusion",
+    "tell": "AI closer",
+    "regex": "\\bin (conclusion|summary|short)\\b"
+  },
+  {
+    "id": "closer-87",
+    "kind": "closer",
+    "match": "To sum up",
+    "tell": "AI closer",
+    "regex": "\\b(to sum (it )?up|all in all|overall,)"
+  },
+  {
+    "id": "closer-88",
+    "kind": "closer",
+    "match": "Remember,",
+    "tell": "AI closer",
+    "regex": "(^|[.!?]\\s+)remember,"
+  },
+  {
+    "id": "closer-89",
+    "kind": "closer",
+    "match": "Keep in mind",
+    "tell": "AI closer",
+    "regex": "\\bkeep in mind\\b"
+  },
+  {
+    "id": "closer-90",
+    "kind": "closer",
+    "match": "By the end",
+    "tell": "AI framing",
+    "regex": "\\bby the end of (this|the) (assignment|activity|lab|lesson|worksheet)\\b"
+  },
+  {
+    "id": "punctuation-91",
+    "kind": "punctuation",
+    "match": "em dash",
+    "tell": "em dash",
+    "regex": "—"
+  },
+  {
+    "id": "punctuation-92",
+    "kind": "punctuation",
+    "match": "double hyphen dash",
+    "tell": "em dash typed as two hyphens",
+    "regex": "\\s--\\s|\\w--\\w"
+  },
+  {
+    "id": "punctuation-93",
+    "kind": "punctuation",
+    "match": "exclamation mark",
+    "tell": "exclamation mark",
+    "regex": "!"
+  },
+  {
+    "id": "punctuation-94",
+    "kind": "punctuation",
+    "match": "emoji",
+    "tell": "emoji",
+    "regex": "\\p{Extended_Pictographic}"
+  },
+  {
+    "id": "punctuation-95",
+    "kind": "punctuation",
+    "match": "markdown bold",
+    "tell": "bold label then colon",
+    "regex": "\\*\\*[^*]+\\*\\*\\s*:?"
+  },
+  {
+    "id": "pattern-96",
+    "kind": "pattern",
+    "match": "not just X but Y",
+    "tell": "not just X but Y",
+    "regex": "\\bnot (just|only|merely|simply)\\b[^.?!]{1,80}?\\bbut( also)?\\b"
+  },
+  {
+    "id": "pattern-97",
+    "kind": "pattern",
+    "match": "it's not X, it's Y",
+    "tell": "it's not X, it's Y",
+    "regex": "\\b(it['’]s|this is|that['’]s) not (just )?(about )?[^.?!,]{1,40}[,;] (it['’]s|this is|that['’]s)\\b"
+  },
+  {
+    "id": "pattern-98",
+    "kind": "pattern",
+    "match": "rule-of-three adjectives",
+    "tell": "rule-of-three padding",
+    "regex": "\\b[a-z]+(ive|ful|ous|able|ible)\\b, [a-z]+(ive|ful|ous|able|ible)\\b,? and [a-z]+(ive|ful|ous|able|ible)\\b"
+  },
+  {
+    "id": "pattern-99",
+    "kind": "pattern",
+    "match": "from X to Y",
+    "tell": "AI sweeping range",
+    "regex": "\\bfrom (tiny|the smallest|microscopic) [^.?!]{1,40} to (the )?(largest|vast|giant|massive)\\b"
+  },
+  {
+    "id": "pattern-100",
+    "kind": "pattern",
+    "match": "whether you're",
+    "tell": "AI framing",
+    "regex": "\\bwhether you['’]re\\b"
+  }
+]

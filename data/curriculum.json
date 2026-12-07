@@ -1,0 +1,109 @@
+{
+  "source_url": "https://www.montgomeryschoolsmd.org/curriculum/science/ms/",
+  "retrieved": "2026-12-07",
+  "note": "Unit titles and NGSS performance expectations are copied from the MCPS Middle School Science Curriculum page. Topics are taken from each unit's overview, essential questions and student activities on that page.",
+  "grades": {
+    "6": {
+      "course": "Investigations in Earth Science",
+      "source_url": "https://www.montgomeryschoolsmd.org/curriculum/science/ms/",
+      "units": [
+        {
+          "number": 1,
+          "name": "Our Watershed, Our World",
+          "topics": ["watersheds", "Chesapeake Bay", "water quality testing", "biodiversity", "spheres of Earth", "limiting factors", "ecosystems", "lab safety", "human impact on watersheds"],
+          "ngss": ["MS-ESS3-3", "MS-LS2-1"]
+        },
+        {
+          "number": 2,
+          "name": "Atmospheric Phenomenon",
+          "topics": ["weather", "climate", "water cycle", "evaporation", "condensation", "precipitation", "air pressure", "air density", "unequal heating", "wind", "humidity", "ocean currents", "weather data", "temperature"],
+          "ngss": ["MS-ETS1-1", "MS-ETS1-2", "MS-ESS2-4", "MS-ESS2-5", "MS-ESS2-6", "MS-ESS3-5"]
+        },
+        {
+          "number": 3,
+          "name": "Dynamic Earth",
+          "topics": ["Earth's interior layers", "plate tectonics", "continental drift", "earthquakes", "faults", "volcanoes", "natural hazards", "weathering", "erosion", "deposition"],
+          "ngss": ["MS-ESS2-1", "MS-ESS2-2", "MS-ESS2-3", "MS-ESS3-1", "MS-ESS3-2"]
+        },
+        {
+          "number": 4,
+          "name": "Earth's Geologic Past",
+          "topics": ["minerals", "rocks", "rock cycle", "fossils", "fossil formation", "geologic time scale", "relative age", "rock layers", "absolute age", "radiometric dating"],
+          "ngss": ["MS-ESS1-4", "MS-ESS2-2", "MS-ESS2-3", "MS-ESS3-3", "MS-ESS3-4", "MS-LS4-1"]
+        },
+        {
+          "number": 5,
+          "name": "Human Impacts on the Environment",
+          "topics": ["natural resources", "renewable resources", "nonrenewable resources", "energy sources", "pollution", "climate change", "population growth", "sustainability", "oceans"],
+          "ngss": ["MS-ETS1-1", "MS-ETS1-2", "MS-ESS3-1", "MS-ESS3-3", "MS-ESS3-4", "MS-PS1-2"]
+        }
+      ]
+    },
+    "7": {
+      "course": "Investigations in Life Science",
+      "source_url": "https://www.montgomeryschoolsmd.org/curriculum/science/ms/",
+      "units": [
+        {
+          "number": 1,
+          "name": "Cellular Structure and Processes",
+          "topics": ["characteristics of living things", "cells", "cell parts", "organelles", "cell membrane", "cell wall", "nucleus", "plant and animal cells", "microscopes", "photosynthesis", "cellular respiration", "hydroponics", "food deserts", "lab safety"],
+          "ngss": ["MS-LS1-1", "MS-LS1-2", "MS-LS1-4", "MS-LS1-5", "MS-LS1-6", "MS-LS1-7"]
+        },
+        {
+          "number": 2,
+          "name": "Matter and Energy Flow in Organisms",
+          "topics": ["body systems", "levels of organization", "tissues", "organs", "plant structures", "nervous system", "senses", "digestive system", "circulatory system", "respiratory system", "dissection"],
+          "ngss": ["MS-ETS1-1", "MS-ETS1-2", "MS-ETS1-3", "MS-LS1-3", "MS-LS1-7", "MS-LS1-4", "MS-LS1-5", "MS-LS1-6", "MS-LS1-8"]
+        },
+        {
+          "number": 3,
+          "name": "Inheritance and Variation of Traits",
+          "topics": ["heredity", "genetics", "sexual reproduction", "asexual reproduction", "traits", "genes", "DNA", "DNA extraction", "mutations", "genetic variation", "animal behavior", "selective breeding", "environmental factors"],
+          "ngss": ["MS-ETS1-1", "MS-LS1-4", "MS-LS1-5", "MS-LS3-1", "MS-LS3-2", "MS-LS4-4", "MS-LS4-5"]
+        },
+        {
+          "number": 4,
+          "name": "Evolutionary Biology",
+          "topics": ["natural selection", "adaptation", "fossil record", "extinct organisms", "homologous structures", "convergent evolution", "cladograms", "common ancestry", "DNA electrophoresis", "evolution"],
+          "ngss": ["MS-ESS1-4", "MS-ESS2-2", "MS-LS4-1", "MS-LS4-2", "MS-LS4-3", "MS-LS4-4", "MS-LS4-5", "MS-LS4-6", "MS-ETS1-1", "MS-ETS1-2"]
+        },
+        {
+          "number": 5,
+          "name": "Ecosystems Interactions, Energy, and Dynamics",
+          "topics": ["ecosystems", "biotic and abiotic factors", "food webs", "food chains", "energy flow", "carbon cycle", "predator and prey", "limiting factors", "populations", "Chesapeake Bay habitats", "habitat restoration"],
+          "ngss": ["MS-LS1-6", "MS-LS2-1", "MS-LS2-2", "MS-LS2-3", "MS-LS2-4", "MS-LS2-5", "MS-ESS3-3", "MS-ESS3-4"]
+        }
+      ]
+    },
+    "8": {
+      "course": "Investigations in Physical Science",
+      "source_url": "https://www.montgomeryschoolsmd.org/curriculum/science/ms/",
+      "units": [
+        {
+          "number": 1,
+          "name": "Matter and Its Interactions",
+          "topics": ["matter", "properties of matter", "measurement", "atoms", "molecules", "elements", "compounds", "mixtures", "chemical formulas", "physical changes", "chemical changes", "chemical reactions", "conservation of mass", "conductors and insulators", "synthetic materials"],
+          "ngss": ["MS-PS1-1", "MS-PS1-2", "MS-PS1-3", "MS-PS1-4", "MS-PS1-5", "MS-PS1-6", "MS-PS3-3", "MS-PS3-4", "MS-ETS1-1", "MS-ETS1-2"]
+        },
+        {
+          "number": 2,
+          "name": "Wave Energy and Attractive Forces",
+          "topics": ["static electricity", "electric circuits", "magnetism", "electromagnets", "motors", "waves", "sound waves", "light", "electromagnetic spectrum", "analog and digital signals"],
+          "ngss": ["MS-PS2-3", "MS-PS2-5", "MS-PS3-2", "MS-PS3-5", "MS-PS4-1", "MS-PS4-2", "MS-PS4-3", "MS-ETS1-1", "MS-ETS1-2"]
+        },
+        {
+          "number": 3,
+          "name": "Energy, Forces, and Motion",
+          "topics": ["motion", "speed", "velocity", "acceleration", "forces", "friction", "gravity", "Newton's laws", "inertia", "momentum", "collisions", "potential energy", "kinetic energy", "water bottle rockets"],
+          "ngss": ["MS-PS2-1", "MS-PS2-2", "MS-PS3-1", "MS-PS3-2"]
+        },
+        {
+          "number": 4,
+          "name": "A Voyage through Space",
+          "topics": ["solar system", "Moon phases", "lunar phases", "eclipses", "seasons", "tides", "gravity", "orbits", "Earth, Moon and Sun motion", "stars", "galaxies", "planets", "formation of the solar system"],
+          "ngss": ["MS-ESS1-1", "MS-ESS1-2", "MS-ESS1-3", "MS-ESS2-1", "MS-PS1-4", "MS-PS2-4", "MS-PS2-5", "MS-ETS1-1", "MS-ETS1-2", "MS-ETS1-3"]
+        }
+      ]
+    }
+  }
+}

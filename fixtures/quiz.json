@@ -1,0 +1,50 @@
+{
+  "type": "quiz",
+  "title": "Forces and Motion Quiz",
+  "grade": "8",
+  "unit": "Energy, Forces, and Motion",
+  "topic": "forces and motion",
+  "ngss": "MS-PS2-2",
+  "questions": [
+    {
+      "prompt": "A car travels 120 meters in 6 seconds. What is its average speed?",
+      "choices": ["10 m/s", "20 m/s", "60 m/s", "720 m/s"],
+      "answer": "20 m/s"
+    },
+    {
+      "prompt": "Which force slows down a book sliding across a table?",
+      "choices": ["Gravity", "Friction", "Magnetism", "Tension"],
+      "answer": "Friction"
+    },
+    {
+      "prompt": "Two people push a box from opposite sides with the same force. What happens to the box?",
+      "choices": ["It moves left", "It moves right", "It does not move", "It speeds up"],
+      "answer": "It does not move"
+    },
+    {
+      "prompt": "The same force is used to push an empty cart and a full cart. Which cart speeds up more?",
+      "choices": ["The empty cart", "The full cart", "Both speed up the same", "Neither cart moves"],
+      "answer": "The empty cart"
+    },
+    {
+      "prompt": "A rocket pushes gas down out of its engine. Which way does the gas push the rocket?",
+      "choices": ["Down", "Up", "Sideways", "It does not push"],
+      "answer": "Up"
+    },
+    {
+      "prompt": "A soccer ball is rolling across the grass and slows to a stop. Explain why it stops. Name the force in your answer.",
+      "answer": "Friction between the ball and the grass acts against the motion. This unbalanced force slows the ball until it stops."
+    }
+  ],
+  "rubric": [
+    {
+      "criterion": "Question 6",
+      "levels": [
+        "Names friction and explains that it acts against the motion until the ball stops.",
+        "Names friction but the explanation is incomplete.",
+        "Gives a reason without naming a force, or names the wrong force.",
+        "No answer or the answer is off topic."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "type": "cer",
+  "title": "Which Cup Keeps Cocoa Hot?",
+  "grade": "8",
+  "unit": "Matter and Its Interactions",
+  "topic": "conductors and insulators",
+  "ngss": "MS-PS3-3",
+  "scenario": "A class poured hot water at 80 degrees Celsius into three cups made of different materials. They measured the water temperature every 10 minutes for 30 minutes.",
+  "data": {
+    "columns": ["Cup material", "Start (°C)", "10 min (°C)", "20 min (°C)", "30 min (°C)"],
+    "rows": [
+      ["Metal", "80", "62", "50", "41"],
+      ["Paper", "80", "68", "58", "50"],
+      ["Foam", "80", "76", "72", "68"]
+    ]
+  },
+  "prompt": "Which cup material is the best insulator for keeping a drink hot?",
+  "sample": {
+    "claim": "The foam cup is the best insulator for keeping a drink hot.",
+    "evidence": "After 30 minutes the water in the foam cup was 68 °C. The paper cup was 50 °C and the metal cup was 41 °C.",
+    "reasoning": "An insulator slows the transfer of thermal energy. The foam cup lost the least heat, so it let the least thermal energy move from the water to the air."
+  },
+  "rubric": [
+    {
+      "criterion": "Claim",
+      "levels": [
+        "Clear claim that names foam as the best insulator.",
+        "Names foam but the claim is unclear or incomplete.",
+        "Claim names the wrong cup.",
+        "No claim."
+      ]
+    },
+    {
+      "criterion": "Evidence",
+      "levels": [
+        "Uses temperatures from the table for all three cups.",
+        "Uses some numbers from the table.",
+        "Describes the data without numbers.",
+        "No evidence or evidence is not from the data."
+      ]
+    },
+    {
+      "criterion": "Reasoning",
+      "levels": [
+        "Explains that insulators slow thermal energy transfer and links this to the data.",
+        "Mentions heat or energy transfer but the link to the data is weak.",
+        "Restates the evidence without a science idea.",
+        "No reasoning."
+      ]
+    }
+  ]
+}

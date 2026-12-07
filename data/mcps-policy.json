@@ -1,0 +1,89 @@
+{
+  "note": "Every rule below was read on the linked montgomeryschoolsmd.org page on the retrieved date. Rules not found on an MCPS page are left out. No MCPS page found in this lookup sets a nightly homework minute limit for middle school, so no limit_minutes is recorded.",
+  "rules": [
+    {
+      "id": "grading-categories",
+      "topic": "grading",
+      "rule": "Secondary grades use two categories: All Tasks (for example tests, projects, essays) and Practice/Preparation (for example homework, in-class practice). Each marking period must include at least 9 All Tasks assignments and at least 5 Practice/Preparation assignments.",
+      "source_url": "https://www.montgomeryschoolsmd.org/siteassets/district/curriculum/grading-and-reporting/sec-grading-and-reporting-faq.pdf",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "id": "practice-completion",
+      "topic": "grading",
+      "rule": "In the Practice/Preparation category, teachers may grade for completion rather than accuracy, depending on the task.",
+      "source_url": "https://www.montgomeryschoolsmd.org/siteassets/district/curriculum/grading-and-reporting/sec-grading-and-reporting-faq.pdf",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "id": "practice-homework-cap",
+      "topic": "homework",
+      "rule": "Homework assigned for practice and preparation may account for no more than 10% of the marking period grade and will be graded for completion (changes to Regulation IKA-RA beginning in the 2026-2027 school year).",
+      "source_url": "https://www.montgomeryschoolsmd.org/siteassets/district/parents/family-resources/grading.pdf",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "id": "single-assignment-cap",
+      "topic": "grading",
+      "rule": "No individual assignment or assessment may count for more than 20% of a student's marking period grade (changes to Regulation IKA-RA beginning in the 2026-2027 school year).",
+      "source_url": "https://www.montgomeryschoolsmd.org/siteassets/district/parents/family-resources/grading.pdf",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "id": "fifty-percent-minimum",
+      "topic": "grading",
+      "rule": "Teachers shall not assign lower than 50% if the student's work shows evidence of making progress on the standards being assessed, regardless of product or accuracy. The 50% minimum applies to both All Tasks and Practice/Preparation.",
+      "source_url": "https://www.montgomeryschoolsmd.org/siteassets/district/curriculum/grading-and-reporting/regulationika-ra-grading-and-reporting-revisions-sy25-26.pdf",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "id": "reassessment",
+      "topic": "grading",
+      "rule": "In all secondary courses, teachers provide students with at least two reassessment opportunities in the All Tasks category per marking period. Eligible assignments are marked with an R in StudentVUE and ParentVUE.",
+      "source_url": "https://www.montgomeryschoolsmd.org/siteassets/district/curriculum/grading-and-reporting/regulationika-ra-grading-and-reporting-revisions-sy25-26.pdf",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "id": "deadlines",
+      "topic": "grading",
+      "rule": "No deadline may be longer than 10 school days after the original due date. Due dates and deadlines are shown in StudentVUE and ParentVUE, and late work is not accepted after the deadline.",
+      "source_url": "https://www.montgomeryschoolsmd.org/siteassets/district/curriculum/grading-and-reporting/regulationika-ra-grading-and-reporting-revisions-sy25-26.pdf",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "id": "return-work",
+      "topic": "grading",
+      "rule": "Graded work will be returned to the student within 10 school days.",
+      "source_url": "https://www.montgomeryschoolsmd.org/siteassets/district/curriculum/grading-and-reporting/regulationika-ra-grading-and-reporting-revisions-sy25-26.pdf",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "id": "homework-frequency",
+      "topic": "homework",
+      "rule": "Teachers should make sure the amount of homework (3 to 5 times a week) fits students' needs and abilities and that the total homework load from all of a student's teachers is reasonable (Regulation IKB-RA, Homework Procedures).",
+      "source_url": "https://www.montgomeryschoolsmd.org/departments/policy/pdf/ikbra.pdf",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "id": "homework-purpose",
+      "topic": "homework",
+      "rule": "Homework should extend learning or give practice in applying concepts first presented in class, give chances for independent work, strengthen concept and skill development, and give chances for enrichment (Regulation IKB-RA).",
+      "source_url": "https://www.montgomeryschoolsmd.org/departments/policy/pdf/ikbra.pdf",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "id": "homework-clear-purpose",
+      "topic": "homework",
+      "rule": "Teachers shall design homework so that students clearly understand the assignment and its purpose, it supports classroom learning, and its amount and timing are grade-level-appropriate. Rigor shall not be confused with the quantity of homework assigned (Board Policy IKB).",
+      "source_url": "https://www.montgomeryschoolsmd.org/departments/policy/pdf/ikb.pdf",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "id": "ai-use",
+      "topic": "grading",
+      "rule": "Teachers will tell students if, when, and how AI may be used for lessons and assignments. Teachers may not rely solely on AI to grade student work and provide feedback.",
+      "source_url": "https://www.montgomeryschoolsmd.org/siteassets/district/parents/family-resources/grading.pdf",
+      "retrieved": "2026-12-07"
+    }
+  ]
+}

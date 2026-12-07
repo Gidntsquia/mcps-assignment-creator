@@ -1,0 +1,87 @@
+{
+  "type": "lab",
+  "title": "Potato Cells in Salt Water",
+  "grade": "7",
+  "unit": "Cellular Structure and Processes",
+  "topic": "cell membranes",
+  "ngss": "MS-LS1-2",
+  "scenario": "The cell membrane controls what moves into and out of a cell. Water can pass through it.",
+  "question": "How does soaking potato slices in salt water or plain water change their mass?",
+  "materials": [
+    "Potato cut into 4 slices of the same size",
+    "2 clear cups",
+    "Tap water",
+    "Salt",
+    "Spoon",
+    "Electronic balance",
+    "Paper towels",
+    "Labels and marker"
+  ],
+  "safety": [
+    "Wear goggles.",
+    "Do not eat the potato or drink the water.",
+    "Wipe up spills right away so no one slips.",
+    "Wash your hands when you finish."
+  ],
+  "procedure": [
+    "Label one cup Plain Water and the other cup Salt Water.",
+    "Fill each cup halfway with tap water.",
+    "Stir 2 spoonfuls of salt into the Salt Water cup until it dissolves.",
+    "Blot each potato slice dry with a paper towel and find its mass on the balance.",
+    "Record each starting mass in the data table.",
+    "Put 2 slices in each cup and wait 20 minutes.",
+    "Take the slices out, blot them dry and find each mass again.",
+    "Record each ending mass and find the change in mass."
+  ],
+  "data_table": {
+    "columns": ["Slice", "Cup", "Starting mass (g)", "Ending mass (g)", "Change in mass (g)"],
+    "rows": 4
+  },
+  "analysis": [
+    {
+      "prompt": "Which slices gained mass and which slices lost mass?",
+      "answer": "The slices in plain water gained mass. The slices in salt water lost mass."
+    },
+    {
+      "prompt": "Explain what moved through the cell membranes to cause the change in mass.",
+      "answer": "Water moved through the cell membranes. It moved into the cells in plain water and out of the cells in salt water."
+    },
+    {
+      "prompt": "How did the slices feel at the end? Compare the two cups.",
+      "answer": "Slices from plain water felt firm and stiff. Slices from salt water felt soft and bendy."
+    },
+    {
+      "prompt": "Why did we use slices of the same size and soak them for the same amount of time?",
+      "answer": "So the only thing that changed was the kind of water. That makes it a fair test."
+    }
+  ],
+  "rubric": [
+    {
+      "criterion": "Data table",
+      "levels": [
+        "All masses recorded with units and the change in mass is correct for every slice.",
+        "All masses recorded. One change in mass is wrong or a unit is missing.",
+        "Some masses are missing or several changes are wrong.",
+        "Table is mostly blank."
+      ]
+    },
+    {
+      "criterion": "Analysis answers",
+      "levels": [
+        "Answers use the data and correctly say that water moved through the cell membrane.",
+        "Answers use the data but the reason for the change is unclear.",
+        "Answers do not use the data or have a wrong reason.",
+        "Answers are missing or off topic."
+      ]
+    },
+    {
+      "criterion": "Lab procedure",
+      "levels": [
+        "Followed every step and safety rule and cleaned up.",
+        "Followed most steps and safety rules.",
+        "Needed several reminders to follow steps or safety rules.",
+        "Did not follow the steps or safety rules."
+      ]
+    }
+  ]
+}

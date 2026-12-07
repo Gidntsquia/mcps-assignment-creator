@@ -1,0 +1,45 @@
+{
+  "type": "worksheet",
+  "title": "Water Cycle Practice",
+  "grade": "6",
+  "unit": "Atmospheric Phenomenon",
+  "topic": "the water cycle",
+  "ngss": "MS-ESS2-4",
+  "questions": [
+    {
+      "prompt": "What is the main source of energy that drives the water cycle?",
+      "choices": ["The Moon", "The Sun", "Wind", "Earth's core"],
+      "answer": "The Sun"
+    },
+    {
+      "prompt": "Water changes from a liquid to a gas. What is this step called?",
+      "choices": ["Condensation", "Precipitation", "Evaporation", "Runoff"],
+      "answer": "Evaporation"
+    },
+    {
+      "prompt": "Clouds form when water vapor cools and turns back into tiny drops of liquid water. What is this step called?",
+      "choices": ["Condensation", "Evaporation", "Infiltration", "Transpiration"],
+      "answer": "Condensation"
+    },
+    {
+      "prompt": "Name two kinds of precipitation.",
+      "answer": "Any two of rain, snow, sleet or hail."
+    },
+    {
+      "prompt": "A puddle on the blacktop is gone by the afternoon. Where did the water go? Use the word evaporation in your answer.",
+      "answer": "The Sun heated the water and it evaporated. It went into the air as water vapor."
+    },
+    {
+      "prompt": "Plants give off water vapor through their leaves. What is this called?",
+      "answer": "Transpiration."
+    },
+    {
+      "prompt": "After a storm, some rain soaks into the ground and some flows over the ground into a stream. Name each of these two paths.",
+      "answer": "Soaking into the ground is infiltration. Flowing over the ground into a stream is runoff."
+    },
+    {
+      "prompt": "Why does a cold glass of water get wet on the outside on a warm day?",
+      "answer": "Water vapor in the air touches the cold glass, cools down and condenses into liquid drops."
+    }
+  ]
+}
