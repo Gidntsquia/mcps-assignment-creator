@@ -1,0 +1,99 @@
+{
+  "notes": "Only rules found on montgomeryschoolsmd.org pages are listed. The main Regulation IKA-RA PDF link (departments/policy/pdf/ikara.pdf) returned 404 on 2026-12-07, so IKA-RA rules come from the MCPS 2025-2026 IKA-RA revisions summary and the MCPS secondary grading FAQ for Regulation IKA-RA. No MCPS page found gives a minute limit for middle school homework, so homework_minutes_limit is null and no time limit is enforced.",
+  "homework_minutes_limit": null,
+  "category_by_type": {
+    "worksheet": "Practice/Preparation",
+    "lab": "All Tasks",
+    "quiz": "All Tasks",
+    "cer": "All Tasks",
+    "basis": "MCPS FAQ: All Tasks examples are tests, projects and essays; Practice/Preparation examples are homework and in-class practice. A lab write-up and a CER write-up are graded as tasks; a teacher can move either in the gradebook.",
+    "source_url": "https://www.montgomeryschoolsmd.org/siteassets/district/curriculum/grading-and-reporting/sec-grading-and-reporting-faq.pdf",
+    "retrieved": "2026-12-07"
+  },
+  "rules": [
+    {
+      "id": "ika-ra-categories",
+      "topic": "grading",
+      "rule": "Secondary grades use two categories: All Tasks (for example tests, projects, essays) and Practice/Preparation (for example homework, in-class practice).",
+      "source_url": "https://www.montgomeryschoolsmd.org/siteassets/district/curriculum/grading-and-reporting/sec-grading-and-reporting-faq.pdf",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "id": "ika-ra-minimum-assignments",
+      "topic": "grading",
+      "rule": "Each marking period must include at least 9 All Tasks assignments and at least 5 Practice/Preparation assignments.",
+      "source_url": "https://www.montgomeryschoolsmd.org/siteassets/district/curriculum/grading-and-reporting/sec-grading-and-reporting-faq.pdf",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "id": "ika-ra-completion-grading",
+      "topic": "grading",
+      "rule": "In the Practice/Preparation category, teachers may grade for completion rather than accuracy, depending on the task.",
+      "source_url": "https://www.montgomeryschoolsmd.org/siteassets/district/curriculum/grading-and-reporting/sec-grading-and-reporting-faq.pdf",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "id": "ika-ra-fifty-percent",
+      "topic": "grading",
+      "rule": "Teachers shall not assign lower than 50% if the student's work shows evidence of making progress on the standards being assessed, regardless of product or accuracy. This applies to both categories.",
+      "source_url": "https://www.montgomeryschoolsmd.org/siteassets/district/curriculum/grading-and-reporting/regulationika-ra-grading-and-reporting-revisions-sy25-26.pdf",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "id": "ika-ra-reassessment",
+      "topic": "grading",
+      "rule": "In all secondary courses, teachers provide at least two reassessment opportunities in the All Tasks category per marking period. Marking period assessments, district assessments and culminating projects may not be reassessed.",
+      "source_url": "https://www.montgomeryschoolsmd.org/siteassets/district/curriculum/grading-and-reporting/regulationika-ra-grading-and-reporting-revisions-sy25-26.pdf",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "id": "ika-ra-deadlines",
+      "topic": "grading",
+      "rule": "No deadline may be longer than 10 school days after the original due date. Late work is not accepted during the final 5 school days of a marking period.",
+      "source_url": "https://www.montgomeryschoolsmd.org/siteassets/district/curriculum/grading-and-reporting/regulationika-ra-grading-and-reporting-revisions-sy25-26.pdf",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "id": "ika-ra-return-work",
+      "topic": "grading",
+      "rule": "Graded work is returned to the student within 10 school days.",
+      "source_url": "https://www.montgomeryschoolsmd.org/siteassets/district/curriculum/grading-and-reporting/regulationika-ra-grading-and-reporting-revisions-sy25-26.pdf",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "id": "ika-ra-final-grade",
+      "topic": "grading",
+      "rule": "Starting in 2025-2026, the final course grade for grades 6-12 is the average of the numeric marking period grades; grade calculation charts are no longer used.",
+      "source_url": "https://www.montgomeryschoolsmd.org/siteassets/district/curriculum/grading-and-reporting/regulationika-ra-grading-and-reporting-revisions-sy25-26.pdf",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "id": "ikb-ra-frequency",
+      "topic": "homework",
+      "rule": "The amount of homework (3 to 5 times a week) should be appropriate to students' needs and abilities, and the total load from all of a student's teachers should be reasonable.",
+      "source_url": "https://www.montgomeryschoolsmd.org/departments/policy/pdf/ikbra.pdf",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "id": "ikb-ra-per-unit",
+      "topic": "homework",
+      "rule": "Each teacher assigns at least one homework activity for each unit of study and tells students how it relates to the instructional objectives and to assessment.",
+      "source_url": "https://www.montgomeryschoolsmd.org/departments/policy/pdf/ikbra.pdf",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "id": "ikb-length-set-by-teacher",
+      "topic": "homework",
+      "rule": "The teacher decides the nature, frequency and length of homework, and avoids homework over the weekend when possible. Rigor is not the same as quantity of homework.",
+      "source_url": "https://www.montgomeryschoolsmd.org/departments/policy/pdf/ikb.pdf",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "id": "ikb-independent",
+      "topic": "homework",
+      "rule": "Homework should be a fair reflection of student work; homework that needs help from parents or tutors has less value for assessing learning. The amount and timing must be grade-level-appropriate.",
+      "source_url": "https://www.montgomeryschoolsmd.org/departments/policy/pdf/ikb.pdf",
+      "retrieved": "2026-12-07"
+    }
+  ]
+}

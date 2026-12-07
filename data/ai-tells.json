@@ -1,0 +1,530 @@
+[
+  {
+    "id": "delve",
+    "label": "delve",
+    "kind": "word",
+    "pattern": "\\b(?:delv(?:e|es|ed|ing))\\b",
+    "tell": "AI vocabulary",
+    "plain": "look at, study"
+  },
+  {
+    "id": "fascinating",
+    "label": "fascinating",
+    "kind": "word",
+    "pattern": "\\b(?:fascinat(?:ing|ed|es|e))\\b",
+    "tell": "hype adjective",
+    "plain": "drop it"
+  },
+  {
+    "id": "crucial",
+    "label": "crucial",
+    "kind": "word",
+    "pattern": "\\b(?:crucial(?:ly)?)\\b",
+    "tell": "hype adjective",
+    "plain": "important, or drop it"
+  },
+  {
+    "id": "vital",
+    "label": "vital",
+    "kind": "word",
+    "pattern": "\\b(?:vital(?:ly)?)\\b",
+    "tell": "hype adjective",
+    "plain": "needed"
+  },
+  {
+    "id": "explore",
+    "label": "explore",
+    "kind": "word",
+    "pattern": "\\b(?:explor(?:e|es|ed|ing|ation|ations))\\b",
+    "tell": "AI vocabulary for classroom tasks",
+    "plain": "look at, test, find out"
+  },
+  {
+    "id": "journey",
+    "label": "journey",
+    "kind": "word",
+    "pattern": "\\b(?:journey(?:s|ed|ing)?)\\b",
+    "tell": "AI metaphor",
+    "plain": "path, trip, or say what moves"
+  },
+  {
+    "id": "tapestry",
+    "label": "tapestry",
+    "kind": "word",
+    "pattern": "\\b(?:tapestr(?:y|ies))\\b",
+    "tell": "AI metaphor",
+    "plain": "drop it"
+  },
+  {
+    "id": "realm",
+    "label": "realm",
+    "kind": "word",
+    "pattern": "\\b(?:realms?)\\b",
+    "tell": "AI metaphor",
+    "plain": "area, topic"
+  },
+  {
+    "id": "embark",
+    "label": "embark",
+    "kind": "word",
+    "pattern": "\\b(?:embark(?:s|ed|ing)?)\\b",
+    "tell": "AI metaphor",
+    "plain": "start"
+  },
+  {
+    "id": "unleash",
+    "label": "unleash",
+    "kind": "word",
+    "pattern": "\\b(?:unleash(?:es|ed|ing)?)\\b",
+    "tell": "AI hype verb",
+    "plain": "use, release"
+  },
+  {
+    "id": "unlock",
+    "label": "unlock",
+    "kind": "word",
+    "pattern": "\\b(?:unlock(?:s|ed|ing)?)\\b",
+    "tell": "AI hype verb",
+    "plain": "learn, find"
+  },
+  {
+    "id": "dive into",
+    "label": "dive into",
+    "kind": "word",
+    "pattern": "\\b(?:dive into|diving into|deep[- ]dive)\\b",
+    "tell": "AI opener",
+    "plain": "start, read"
+  },
+  {
+    "id": "intricate",
+    "label": "intricate",
+    "kind": "word",
+    "pattern": "\\b(?:intricate(?:ly)?)\\b",
+    "tell": "AI adjective",
+    "plain": "detailed, or drop it"
+  },
+  {
+    "id": "pivotal",
+    "label": "pivotal",
+    "kind": "word",
+    "pattern": "\\b(?:pivotal)\\b",
+    "tell": "AI adjective",
+    "plain": "main, important"
+  },
+  {
+    "id": "plethora",
+    "label": "plethora",
+    "kind": "word",
+    "pattern": "\\b(?:plethora)\\b",
+    "tell": "AI vocabulary",
+    "plain": "many"
+  },
+  {
+    "id": "myriad",
+    "label": "myriad",
+    "kind": "word",
+    "pattern": "\\b(?:myriad)\\b",
+    "tell": "AI vocabulary",
+    "plain": "many"
+  },
+  {
+    "id": "testament",
+    "label": "testament",
+    "kind": "word",
+    "pattern": "\\b(?:testament)\\b",
+    "tell": "AI vocabulary",
+    "plain": "evidence, sign"
+  },
+  {
+    "id": "harness",
+    "label": "harness",
+    "kind": "word",
+    "pattern": "\\b(?:harness(?:es|ed|ing)?)\\b",
+    "tell": "AI verb",
+    "plain": "use"
+  },
+  {
+    "id": "foster",
+    "label": "foster",
+    "kind": "word",
+    "pattern": "\\b(?:foster(?:s|ed|ing)?)\\b",
+    "tell": "AI verb",
+    "plain": "build, help"
+  },
+  {
+    "id": "leverage",
+    "label": "leverage",
+    "kind": "word",
+    "pattern": "\\b(?:leverag(?:e|es|ed|ing))\\b",
+    "tell": "AI verb",
+    "plain": "use"
+  },
+  {
+    "id": "navigate",
+    "label": "navigate",
+    "kind": "word",
+    "pattern": "\\b(?:navigat(?:e|es|ed|ing))\\b",
+    "tell": "AI metaphor",
+    "plain": "work through, find"
+  },
+  {
+    "id": "seamless",
+    "label": "seamless",
+    "kind": "word",
+    "pattern": "\\b(?:seamless(?:ly)?)\\b",
+    "tell": "AI adjective",
+    "plain": "drop it"
+  },
+  {
+    "id": "robust",
+    "label": "robust",
+    "kind": "word",
+    "pattern": "\\b(?:robust)\\b",
+    "tell": "AI adjective",
+    "plain": "strong"
+  },
+  {
+    "id": "elevate",
+    "label": "elevate",
+    "kind": "word",
+    "pattern": "\\b(?:elevat(?:e|es|ed|ing))\\b",
+    "tell": "AI verb",
+    "plain": "raise, improve"
+  },
+  {
+    "id": "showcase",
+    "label": "showcase",
+    "kind": "word",
+    "pattern": "\\b(?:showcas(?:e|es|ed|ing))\\b",
+    "tell": "AI verb",
+    "plain": "show"
+  },
+  {
+    "id": "underscore",
+    "label": "underscore",
+    "kind": "word",
+    "pattern": "\\b(?:underscor(?:e|es|ed|ing))\\b",
+    "tell": "AI verb",
+    "plain": "show"
+  },
+  {
+    "id": "nuanced",
+    "label": "nuanced",
+    "kind": "word",
+    "pattern": "\\b(?:nuanced?)\\b",
+    "tell": "AI adjective",
+    "plain": "drop it"
+  },
+  {
+    "id": "multifaceted",
+    "label": "multifaceted",
+    "kind": "word",
+    "pattern": "\\b(?:multi-?faceted)\\b",
+    "tell": "AI adjective",
+    "plain": "drop it"
+  },
+  {
+    "id": "paramount",
+    "label": "paramount",
+    "kind": "word",
+    "pattern": "\\b(?:paramount)\\b",
+    "tell": "AI adjective",
+    "plain": "most important"
+  },
+  {
+    "id": "captivating",
+    "label": "captivating",
+    "kind": "word",
+    "pattern": "\\b(?:captivat(?:e|es|ed|ing))\\b",
+    "tell": "hype adjective",
+    "plain": "drop it"
+  },
+  {
+    "id": "intriguing",
+    "label": "intriguing",
+    "kind": "word",
+    "pattern": "\\b(?:intrigu(?:e|es|ed|ing))\\b",
+    "tell": "hype adjective",
+    "plain": "drop it"
+  },
+  {
+    "id": "remarkable",
+    "label": "remarkable",
+    "kind": "word",
+    "pattern": "\\b(?:remarkabl[ey])\\b",
+    "tell": "hype adjective",
+    "plain": "drop it"
+  },
+  {
+    "id": "incredible",
+    "label": "incredible",
+    "kind": "word",
+    "pattern": "\\b(?:incredibl[ey])\\b",
+    "tell": "hype adjective",
+    "plain": "drop it"
+  },
+  {
+    "id": "amazing",
+    "label": "amazing",
+    "kind": "word",
+    "pattern": "\\b(?:amaz(?:ing|ingly|ed))\\b",
+    "tell": "hype adjective",
+    "plain": "drop it"
+  },
+  {
+    "id": "awesome",
+    "label": "awesome",
+    "kind": "word",
+    "pattern": "\\b(?:awesome)\\b",
+    "tell": "chatty adjective",
+    "plain": "drop it"
+  },
+  {
+    "id": "exciting",
+    "label": "exciting",
+    "kind": "word",
+    "pattern": "\\b(?:excit(?:ing|ed))\\b",
+    "tell": "cheerful tone",
+    "plain": "drop it"
+  },
+  {
+    "id": "vibrant",
+    "label": "vibrant",
+    "kind": "word",
+    "pattern": "\\b(?:vibrant)\\b",
+    "tell": "AI adjective",
+    "plain": "drop it"
+  },
+  {
+    "id": "profound",
+    "label": "profound",
+    "kind": "word",
+    "pattern": "\\b(?:profound(?:ly)?)\\b",
+    "tell": "AI adjective",
+    "plain": "drop it"
+  },
+  {
+    "id": "truly",
+    "label": "truly",
+    "kind": "word",
+    "pattern": "\\b(?:truly)\\b",
+    "tell": "AI intensifier",
+    "plain": "drop it"
+  },
+  {
+    "id": "beacon",
+    "label": "beacon",
+    "kind": "word",
+    "pattern": "\\b(?:beacons?)\\b",
+    "tell": "AI metaphor",
+    "plain": "drop it"
+  },
+  {
+    "id": "symphony",
+    "label": "symphony",
+    "kind": "word",
+    "pattern": "\\b(?:symphon(?:y|ies))\\b",
+    "tell": "AI metaphor",
+    "plain": "drop it"
+  },
+  {
+    "id": "curious",
+    "label": "curious",
+    "kind": "word",
+    "pattern": "\\b(?:curious|curiosity)\\b",
+    "tell": "cheerful tone about the student",
+    "plain": "drop it"
+  },
+  {
+    "id": "moreover",
+    "label": "moreover",
+    "kind": "word",
+    "pattern": "\\b(?:moreover|furthermore|additionally)\\b",
+    "tell": "essay connector",
+    "plain": "also, or a new sentence"
+  },
+  {
+    "id": "ever-changing",
+    "label": "ever-changing",
+    "kind": "word",
+    "pattern": "\\b(?:ever-(?:changing|evolving|present))\\b",
+    "tell": "AI adjective",
+    "plain": "changing"
+  },
+  {
+    "id": "budding scientist",
+    "label": "budding scientist",
+    "kind": "word",
+    "pattern": "\\b(?:(?:budding|young|future) scientists?)\\b",
+    "tell": "flattering address",
+    "plain": "drop it"
+  },
+  {
+    "id": "superhero",
+    "label": "superhero",
+    "kind": "word",
+    "pattern": "\\b(?:super ?heroe?s?)\\b",
+    "tell": "cute metaphor",
+    "plain": "say what it does"
+  },
+  {
+    "id": "let's",
+    "label": "let's",
+    "kind": "phrase",
+    "pattern": "\\blet[’']s\\b|\\blet us\\b",
+    "tell": "AI opener",
+    "plain": "start with the task"
+  },
+  {
+    "id": "imagine",
+    "label": "imagine",
+    "kind": "phrase",
+    "pattern": "\\bimagin(?:e|es|ing)\\b|\\bpicture this\\b",
+    "tell": "AI opener",
+    "plain": "state the setup plainly"
+  },
+  {
+    "id": "have you ever wondered",
+    "label": "have you ever wondered",
+    "kind": "phrase",
+    "pattern": "\\b(?:have you )?ever wondered\\b|\\bdid you know\\b",
+    "tell": "AI opener",
+    "plain": "ask the question"
+  },
+  {
+    "id": "in conclusion",
+    "label": "in conclusion",
+    "kind": "phrase",
+    "pattern": "\\bin (?:conclusion|summary)\\b|\\bto sum (?:it )?up\\b|^\\s*overall,",
+    "tell": "AI closer",
+    "plain": "drop it"
+  },
+  {
+    "id": "remember,",
+    "label": "remember,",
+    "kind": "phrase",
+    "pattern": "(?:^|[.?]\\s+)remember\\b|\\bremember\\s*[,:]",
+    "tell": "AI closer or reminder",
+    "plain": "drop it"
+  },
+  {
+    "id": "keep in mind",
+    "label": "keep in mind",
+    "kind": "phrase",
+    "pattern": "\\bkeep in mind\\b",
+    "tell": "AI reminder",
+    "plain": "drop it"
+  },
+  {
+    "id": "it's important to note",
+    "label": "it's important to note",
+    "kind": "phrase",
+    "pattern": "\\bit[’']?s (?:important|worth) (?:to )?not(?:e|ing)\\b|\\bit is (?:important|worth) (?:to )?not(?:e|ing)\\b|\\bworth noting\\b",
+    "tell": "AI filler",
+    "plain": "drop it"
+  },
+  {
+    "id": "plays a key role",
+    "label": "plays a key role",
+    "kind": "phrase",
+    "pattern": "\\bplays? an? (?:key|crucial|vital|important|central|significant|major) role\\b",
+    "tell": "AI filler phrase",
+    "plain": "say what it does"
+  },
+  {
+    "id": "serves as",
+    "label": "serves as",
+    "kind": "phrase",
+    "pattern": "\\bserv(?:es|e|ing) as\\b",
+    "tell": "AI filler verb",
+    "plain": "is, acts as"
+  },
+  {
+    "id": "in this activity, you will",
+    "label": "in this activity, you will",
+    "kind": "phrase",
+    "pattern": "\\bin this (?:activity|worksheet|lab|assignment|lesson|task|investigation),? you\\b|\\bby the end of this\\b|\\byou will (?:learn|discover)\\b",
+    "tell": "AI introduction",
+    "plain": "drop it"
+  },
+  {
+    "id": "encouragement",
+    "label": "encouragement",
+    "kind": "phrase",
+    "pattern": "\\bgreat (?:job|work)\\b|\\bgood luck\\b|\\byou[’']?ve got this\\b|\\bhave fun\\b|\\bhappy (?:learning|exploring|experimenting)\\b|\\byou can do (?:it|this)\\b",
+    "tell": "encouragement line",
+    "plain": "drop it"
+  },
+  {
+    "id": "wonders of",
+    "label": "wonders of",
+    "kind": "phrase",
+    "pattern": "\\b(?:wonders?|myster(?:y|ies)|secrets?|magic) of\\b",
+    "tell": "AI hype phrase",
+    "plain": "drop it"
+  },
+  {
+    "id": "the world around us",
+    "label": "the world around us",
+    "kind": "phrase",
+    "pattern": "\\b(?:the world around (?:us|you)|in today[’']?s world|everyday life)\\b",
+    "tell": "AI filler phrase",
+    "plain": "drop it"
+  },
+  {
+    "id": "fun fact",
+    "label": "fun fact",
+    "kind": "phrase",
+    "pattern": "\\bfun facts?\\b",
+    "tell": "chatty tone",
+    "plain": "drop it"
+  },
+  {
+    "id": "not just X but Y",
+    "label": "not just X but Y",
+    "kind": "phrase",
+    "pattern": "\\bnot (?:just|only|merely|simply)\\b[^.?!]{1,60}?\\bbut\\b",
+    "tell": "AI contrast pattern",
+    "plain": "say the point once"
+  },
+  {
+    "id": "em dash",
+    "label": "em dash",
+    "kind": "punctuation",
+    "pattern": "\\u2014|\\s\\u2013\\s|\\s--\\s",
+    "tell": "punctuation tell",
+    "plain": "use a period or comma"
+  },
+  {
+    "id": "exclamation mark",
+    "label": "exclamation mark",
+    "kind": "punctuation",
+    "pattern": "!",
+    "tell": "cheerful tone",
+    "plain": "use a period"
+  },
+  {
+    "id": "emoji",
+    "label": "emoji",
+    "kind": "punctuation",
+    "pattern": "\\p{Extended_Pictographic}",
+    "tell": "emoji",
+    "plain": "drop it"
+  },
+  {
+    "id": "bold label",
+    "label": "bold label",
+    "kind": "format",
+    "pattern": "\\*\\*[^*]+\\*\\*|^\\s*[-*\\u2022]\\s|__[^_]+__",
+    "tell": "markdown bold label or bullet",
+    "plain": "plain text"
+  },
+  {
+    "id": "rule of three adjectives",
+    "label": "rule of three adjectives",
+    "kind": "pattern",
+    "pattern": "\\b(?:clear|concise|engaging|interactive|hands-on|fun|meaningful|accurate|detailed|thoughtful|creative|complex|dynamic|diverse|powerful|essential|important|unique|simple|effective|efficient|amazing|beautiful|interesting|exciting|vital|crucial|key|rich|deep|careful|complete|organized|specific|strong|logical)\\b,\\s+(?:clear|concise|engaging|interactive|hands-on|fun|meaningful|accurate|detailed|thoughtful|creative|complex|dynamic|diverse|powerful|essential|important|unique|simple|effective|efficient|amazing|beautiful|interesting|exciting|vital|crucial|key|rich|deep|careful|complete|organized|specific|strong|logical)\\b,?\\s+(?:and|or)\\s+(?:clear|concise|engaging|interactive|hands-on|fun|meaningful|accurate|detailed|thoughtful|creative|complex|dynamic|diverse|powerful|essential|important|unique|simple|effective|efficient|amazing|beautiful|interesting|exciting|vital|crucial|key|rich|deep|careful|complete|organized|specific|strong|logical)\\b",
+    "tell": "rule-of-three padding",
+    "plain": "pick one word"
+  }
+]

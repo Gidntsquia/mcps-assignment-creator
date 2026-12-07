@@ -1,0 +1,52 @@
+{
+  "type": "cer",
+  "title": "Which Mug Keeps Cocoa Hot?",
+  "grade": "8",
+  "unit": "Matter and Its Interactions",
+  "standard": "MS-PS3-3",
+  "estimated_minutes": 30,
+  "scenario": "Jada poured the same amount of hot cocoa into a metal mug, a ceramic mug and a foam cup. She measured the temperature every 5 minutes.",
+  "data": {
+    "columns": ["Cup", "Start (°C)", "After 10 min (°C)", "After 20 min (°C)"],
+    "rows": [
+      ["Metal mug", "80", "62", "50"],
+      ["Ceramic mug", "80", "68", "59"],
+      ["Foam cup", "80", "75", "70"]
+    ]
+  },
+  "prompt": "Which cup should Jada use to keep her cocoa hot the longest? Use the data to support your answer.",
+  "sample": {
+    "claim": "Jada should use the foam cup to keep her cocoa hot the longest.",
+    "evidence": "After 20 minutes the cocoa in the foam cup was 70 °C. The ceramic mug was 59 °C and the metal mug was 50 °C.",
+    "reasoning": "Foam is an insulator, so thermal energy moves through it slowly. Metal is a conductor, so heat left the cocoa fastest in the metal mug."
+  },
+  "rubric": {
+    "levels": ["3 Strong", "2 Developing", "1 Beginning"],
+    "rows": [
+      {
+        "criterion": "Claim",
+        "cells": [
+          "Names the foam cup and answers the question in one clear sentence.",
+          "Names a cup but the sentence is unclear.",
+          "Names the wrong cup or does not answer."
+        ]
+      },
+      {
+        "criterion": "Evidence",
+        "cells": [
+          "Uses temperatures from at least two cups to compare them.",
+          "Uses one number or describes the data without numbers.",
+          "No data used."
+        ]
+      },
+      {
+        "criterion": "Reasoning",
+        "cells": [
+          "Uses insulator and conductor to explain why the foam cup lost heat slowest.",
+          "Says foam holds heat but does not explain energy transfer.",
+          "No science idea given."
+        ]
+      }
+    ]
+  }
+}

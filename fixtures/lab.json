@@ -1,0 +1,86 @@
+{
+  "type": "lab",
+  "title": "Osmosis in an Egg",
+  "grade": "7",
+  "unit": "Cellular Structure and Processes",
+  "standard": "MS-LS1-2",
+  "estimated_minutes": 45,
+  "question": "How does the liquid an egg sits in change the mass of the egg?",
+  "scenario": "Vinegar dissolves an egg's shell and leaves the membrane. The membrane lets water pass through but holds in most other molecules, like a cell membrane does.",
+  "materials": [
+    "3 eggs with shells removed by soaking in vinegar for 2 days",
+    "3 clear cups",
+    "Water",
+    "Corn syrup",
+    "Salt water",
+    "Balance that reads to 0.1 gram",
+    "Paper towels",
+    "Masking tape and marker"
+  ],
+  "safety": [
+    "Wear goggles while you handle vinegar and syrup.",
+    "Wash your hands after touching the eggs.",
+    "Wipe up spills right away so no one slips."
+  ],
+  "steps": [
+    "Label the cups Water, Corn Syrup and Salt Water.",
+    "Pat each egg dry with a paper towel.",
+    "Find the mass of each egg on the balance and record it in the data table.",
+    "Put one egg in each cup and cover it with that cup's liquid.",
+    "Leave the cups overnight in a place where they will not be bumped.",
+    "The next day, take each egg out, pat it dry and find its mass again.",
+    "Subtract to find the change in mass for each egg and record it."
+  ],
+  "data_table": {
+    "columns": ["Liquid", "Mass before (g)", "Mass after (g)", "Change in mass (g)", "What the egg looks like"],
+    "rows": 3
+  },
+  "analysis": [
+    {
+      "prompt": "Which egg gained the most mass? Use your data in your answer.",
+      "answer": "The egg in water should gain mass, often 10 to 20 grams, because water moved into the egg."
+    },
+    {
+      "prompt": "Which egg lost mass? What moved out of the egg?",
+      "answer": "The egg in corn syrup loses mass. Water moved out of the egg into the syrup."
+    },
+    {
+      "prompt": "The egg membrane acts like a cell membrane. What does this lab show about what a cell membrane does?",
+      "answer": "A cell membrane controls what goes in and out of the cell. Water can cross it, but larger molecules like sugar cannot."
+    },
+    {
+      "prompt": "A celery stalk is left in salt water for a day. Predict what happens to it and explain why.",
+      "answer": "It gets limp. Water moves out of the celery cells into the salt water, so the cells shrink."
+    }
+  ],
+  "expected_results": "Egg in water gets bigger and heavier. Egg in corn syrup gets smaller and lighter. Egg in salt water loses a small amount of mass.",
+  "rubric": {
+    "levels": ["Meets", "Approaching", "Not yet"],
+    "rows": [
+      {
+        "criterion": "Data table",
+        "cells": [
+          "All masses and changes recorded with units.",
+          "Most masses recorded; some units or changes missing.",
+          "Table mostly empty or no units."
+        ]
+      },
+      {
+        "criterion": "Uses data",
+        "cells": [
+          "Answers cite the measured change in mass for each egg.",
+          "Answers mention results but give no numbers.",
+          "Answers do not refer to the data."
+        ]
+      },
+      {
+        "criterion": "Membrane idea",
+        "cells": [
+          "Explains that water moved through the membrane and why.",
+          "Says the egg changed size but not how water moved.",
+          "No link to the membrane."
+        ]
+      }
+    ]
+  }
+}

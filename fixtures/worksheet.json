@@ -1,0 +1,40 @@
+{
+  "type": "worksheet",
+  "title": "Air Masses and Fronts",
+  "grade": "6",
+  "unit": "Atmospheric Phenomenon",
+  "standard": "MS-ESS2-5",
+  "estimated_minutes": 25,
+  "items": [
+    {
+      "prompt": "What is an air mass?",
+      "answer": "A large body of air that has about the same temperature and humidity throughout."
+    },
+    {
+      "prompt": "An air mass that forms over the Gulf of Mexico is most likely to be",
+      "choices": ["warm and humid", "warm and dry", "cold and humid", "cold and dry"],
+      "answer": "warm and humid"
+    },
+    {
+      "prompt": "What is a front?",
+      "answer": "The boundary where two air masses with different temperatures or humidity meet."
+    },
+    {
+      "prompt": "A cold front moves into an area. What kind of weather usually comes with it?",
+      "choices": ["Weeks of clear, calm days", "Thunderstorms, then cooler and drier air", "Light fog that lasts all day", "No change in the weather"],
+      "answer": "Thunderstorms, then cooler and drier air"
+    },
+    {
+      "prompt": "Warm air rises over cold air at a warm front. Why do clouds form there?",
+      "answer": "As the warm air rises it cools. Water vapor in the air condenses into droplets that make clouds."
+    },
+    {
+      "prompt": "The barometer reading in Rockville drops all afternoon. What weather would you predict for the evening? Give one reason.",
+      "answer": "Clouds or rain. Falling air pressure usually means a low-pressure system or front is moving in."
+    },
+    {
+      "prompt": "Name one tool a meteorologist uses to measure the air and what it measures.",
+      "answer": "Any one: thermometer for temperature, barometer for air pressure, hygrometer for humidity, anemometer for wind speed."
+    }
+  ]
+}

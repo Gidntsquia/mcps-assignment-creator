@@ -1,0 +1,59 @@
+{
+  "type": "quiz",
+  "title": "Forces and Motion Quiz",
+  "grade": "8",
+  "unit": "Energy, Forces, and Motion",
+  "standard": "MS-PS2-2",
+  "estimated_minutes": 20,
+  "items": [
+    {
+      "prompt": "A cart travels 30 meters in 6 seconds. What is its average speed?",
+      "choices": ["5 m/s", "24 m/s", "36 m/s", "180 m/s"],
+      "answer": "5 m/s"
+    },
+    {
+      "prompt": "Two students push a box from opposite sides with equal force. What happens to the box?",
+      "choices": ["It speeds up", "It stays still", "It moves toward the stronger student", "It spins"],
+      "answer": "It stays still"
+    },
+    {
+      "prompt": "Which change would make a toy car speed up the most when you push it with the same force?",
+      "choices": ["Add clay to make it heavier", "Remove weight to make it lighter", "Paint it a darker color", "Push it on carpet"],
+      "answer": "Remove weight to make it lighter"
+    },
+    {
+      "prompt": "Friction acts on a sliding book. In which direction does the friction force point?",
+      "choices": ["The same way the book moves", "Opposite to the way the book moves", "Straight up", "Straight down"],
+      "answer": "Opposite to the way the book moves"
+    },
+    {
+      "prompt": "A soccer ball rolls across the grass and slows down. Explain why it slows down using the word force.",
+      "answer": "Friction from the grass is an unbalanced force acting against the motion, so the ball slows down."
+    },
+    {
+      "prompt": "A truck and a bike move at the same speed. Which is harder to stop, and why?",
+      "answer": "The truck. It has more mass, so it takes a larger force to change its motion."
+    }
+  ],
+  "rubric": {
+    "levels": ["Full credit", "Partial credit", "No credit"],
+    "rows": [
+      {
+        "criterion": "Science idea",
+        "cells": [
+          "Names the correct force or property, such as friction or mass.",
+          "Names a force but not the one that matters here.",
+          "No force or property named."
+        ]
+      },
+      {
+        "criterion": "Explanation",
+        "cells": [
+          "Says how the force or mass changes the motion.",
+          "Describes the motion but does not connect it to the force.",
+          "No explanation given."
+        ]
+      }
+    ]
+  }
+}
