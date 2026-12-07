@@ -1,0 +1,157 @@
+{
+  "source_url": "https://www.montgomeryschoolsmd.org/curriculum/science/ms/",
+  "retrieved": "2026-12-07",
+  "note": "Unit names, topics and NGSS performance expectations come from the MCPS middle school science page. Topics are taken from each unit's overview and student activity list. ngss_titles are the NGSS performance expectation statements, shortened, from nextgenscience.org.",
+  "grades": {
+    "6": {
+      "course": "Investigations in Earth Science",
+      "source_url": "https://www.montgomeryschoolsmd.org/curriculum/science/ms/",
+      "units": [
+        {
+          "name": "Our Watershed, Our World",
+          "topics": ["watershed", "Chesapeake Bay", "water quality", "biodiversity", "limiting factors", "spheres of Earth", "ecosystems", "human impact on watersheds", "lab safety"],
+          "ngss": ["MS-ESS3-3", "MS-LS2-1"]
+        },
+        {
+          "name": "Atmospheric Phenomenon",
+          "topics": ["weather", "climate", "water cycle", "air pressure", "air density", "unequal heating", "humidity", "wind", "precipitation", "ocean currents", "weather data", "climate patterns"],
+          "ngss": ["MS-ESS2-4", "MS-ESS2-5", "MS-ESS2-6", "MS-ESS3-5", "MS-ETS1-1", "MS-ETS1-2"]
+        },
+        {
+          "name": "Dynamic Earth",
+          "topics": ["Earth's layers", "plate tectonics", "continental drift", "earthquakes", "faults", "volcanoes", "weathering", "erosion", "natural hazards"],
+          "ngss": ["MS-ESS2-1", "MS-ESS2-2", "MS-ESS2-3", "MS-ESS3-1", "MS-ESS3-2"]
+        },
+        {
+          "name": "Earth's Geologic Past",
+          "topics": ["minerals", "rocks", "rock cycle", "fossils", "geologic time scale", "relative age", "rock layers", "absolute age"],
+          "ngss": ["MS-ESS1-4", "MS-ESS2-2", "MS-ESS2-3", "MS-ESS3-3", "MS-ESS3-4", "MS-LS4-1"]
+        },
+        {
+          "name": "Human Impacts on the Environment",
+          "topics": ["natural resources", "renewable resources", "nonrenewable resources", "energy sources", "pollution", "climate change", "ocean pollution", "sustainability"],
+          "ngss": ["MS-ESS3-1", "MS-ESS3-3", "MS-ESS3-4", "MS-PS1-2", "MS-ETS1-1", "MS-ETS1-2"]
+        }
+      ]
+    },
+    "7": {
+      "course": "Investigations in Life Science",
+      "source_url": "https://www.montgomeryschoolsmd.org/curriculum/science/ms/",
+      "units": [
+        {
+          "name": "Cellular Structure and Processes",
+          "topics": ["characteristics of living things", "cells", "cell membrane", "cell wall", "organelles", "microscopes", "plant and animal cells", "diffusion", "osmosis", "photosynthesis", "cellular respiration", "hydroponics", "food deserts"],
+          "ngss": ["MS-LS1-1", "MS-LS1-2", "MS-LS1-4", "MS-LS1-5", "MS-LS1-6", "MS-LS1-7"]
+        },
+        {
+          "name": "Matter and Energy Flow in Organisms",
+          "topics": ["levels of organization", "tissues", "organs", "body systems", "plant structures", "nervous system", "senses", "digestion", "circulation", "respiration", "frog dissection"],
+          "ngss": ["MS-LS1-3", "MS-LS1-4", "MS-LS1-5", "MS-LS1-6", "MS-LS1-7", "MS-LS1-8", "MS-ETS1-1", "MS-ETS1-2", "MS-ETS1-3"]
+        },
+        {
+          "name": "Inheritance and Variation of Traits",
+          "topics": ["sexual reproduction", "asexual reproduction", "heredity", "genetics", "genes", "traits", "DNA", "DNA extraction", "mutations", "selective breeding", "animal behavior", "environmental factors and growth"],
+          "ngss": ["MS-LS1-4", "MS-LS1-5", "MS-LS3-1", "MS-LS3-2", "MS-LS4-4", "MS-LS4-5", "MS-ETS1-1"]
+        },
+        {
+          "name": "Evolutionary Biology",
+          "topics": ["natural selection", "adaptation", "fossil record", "extinct organisms", "homologous structures", "convergent evolution", "cladograms", "common ancestry", "gel electrophoresis", "genetic variation"],
+          "ngss": ["MS-LS4-1", "MS-LS4-2", "MS-LS4-3", "MS-LS4-4", "MS-LS4-5", "MS-LS4-6", "MS-ESS1-4", "MS-ESS2-2", "MS-ETS1-1", "MS-ETS1-2"]
+        },
+        {
+          "name": "Ecosystems Interactions, Energy, and Dynamics",
+          "topics": ["ecosystems", "populations", "food webs", "food chains", "producers", "consumers", "decomposers", "competition", "limited resources", "biodiversity", "energy flow", "cycling of matter"],
+          "ngss": ["MS-LS1-6", "MS-LS2-1", "MS-LS2-2", "MS-LS2-3", "MS-LS2-4", "MS-LS2-5", "MS-ESS3-3", "MS-ESS3-4"]
+        }
+      ]
+    },
+    "8": {
+      "course": "Investigations in Physical Science",
+      "source_url": "https://www.montgomeryschoolsmd.org/curriculum/science/ms/",
+      "units": [
+        {
+          "name": "Matter and Its Interactions",
+          "topics": ["matter", "measurement", "density", "atoms", "molecules", "elements", "chemical formulas", "physical changes", "chemical changes", "chemical reactions", "conservation of mass", "mixtures", "conductors and insulators", "synthetic materials"],
+          "ngss": ["MS-PS1-1", "MS-PS1-2", "MS-PS1-3", "MS-PS1-4", "MS-PS1-5", "MS-PS1-6", "MS-PS3-3", "MS-PS3-4", "MS-ETS1-1", "MS-ETS1-2"]
+        },
+        {
+          "name": "Wave Energy and Attractive Forces",
+          "topics": ["static electricity", "electric circuits", "magnetism", "electromagnets", "electric motors", "waves", "sound waves", "light", "electromagnetic spectrum", "analog and digital signals"],
+          "ngss": ["MS-PS2-3", "MS-PS2-5", "MS-PS3-2", "MS-PS3-5", "MS-PS4-1", "MS-PS4-2", "MS-PS4-3", "MS-ETS1-1", "MS-ETS1-2"]
+        },
+        {
+          "name": "Energy, Forces, and Motion",
+          "topics": ["motion", "speed", "velocity", "acceleration", "forces", "friction", "gravity", "Newton's laws", "momentum", "collisions", "potential energy", "kinetic energy", "bottle rockets"],
+          "ngss": ["MS-PS2-1", "MS-PS2-2", "MS-PS3-1", "MS-PS3-2", "MS-ETS1-1"]
+        },
+        {
+          "name": "A Voyage through Space",
+          "topics": ["solar system", "planets", "moons", "Moon phases", "lunar phases", "eclipses", "tides", "seasons", "gravity", "stars", "galaxies", "formation of the solar system", "motion of objects in the sky"],
+          "ngss": ["MS-ESS1-1", "MS-ESS1-2", "MS-ESS1-3", "MS-ESS2-1", "MS-PS1-4", "MS-PS2-4", "MS-PS2-5", "MS-ETS1-1", "MS-ETS1-2", "MS-ETS1-3"]
+        }
+      ]
+    }
+  },
+  "ngss_source_url": "https://www.nextgenscience.org/search-standards",
+  "ngss_titles": {
+    "MS-PS1-1": "Models of the atomic composition of simple molecules and extended structures",
+    "MS-PS1-2": "Properties of substances before and after they interact to tell if a chemical reaction occurred",
+    "MS-PS1-3": "Synthetic materials come from natural resources and affect society",
+    "MS-PS1-4": "Adding or removing thermal energy changes particle motion, temperature and state of a substance",
+    "MS-PS1-5": "Model showing atoms are conserved in a chemical reaction so mass is conserved",
+    "MS-PS1-6": "Design a device that releases or absorbs thermal energy by chemical processes",
+    "MS-PS2-1": "Newton's third law in a collision of two objects",
+    "MS-PS2-2": "Change in an object's motion depends on the sum of the forces on it and its mass",
+    "MS-PS2-3": "Factors that affect the strength of electric and magnetic forces",
+    "MS-PS2-4": "Gravitational interactions are attractive and depend on the masses of the objects",
+    "MS-PS2-5": "Fields exist between objects exerting forces on each other even when not in contact",
+    "MS-PS3-1": "Kinetic energy relates to the mass and the speed of an object",
+    "MS-PS3-2": "Changing the arrangement of objects at a distance changes the potential energy stored",
+    "MS-PS3-3": "Design a device that minimizes or maximizes thermal energy transfer",
+    "MS-PS3-4": "Relationship among energy transferred, type of matter, mass and change in temperature",
+    "MS-PS3-5": "When the kinetic energy of an object changes, energy is transferred to or from the object",
+    "MS-PS4-1": "Waves: amplitude relates to the energy in a wave",
+    "MS-PS4-2": "Waves are reflected, absorbed or transmitted through materials, including light and sound",
+    "MS-PS4-3": "Digital signals are a more reliable way to encode and transmit information than analog signals",
+    "MS-LS1-1": "Living things are made of cells, either one cell or many types and numbers of cells",
+    "MS-LS1-2": "Function of a cell as a whole and how cell parts such as the nucleus, chloroplasts, mitochondria, cell membrane and cell wall contribute",
+    "MS-LS1-3": "The body is a system of interacting subsystems made of groups of cells",
+    "MS-LS1-4": "Animal behaviors and plant structures affect the chance of successful reproduction",
+    "MS-LS1-5": "Environmental and genetic factors influence the growth of organisms",
+    "MS-LS1-6": "Role of photosynthesis in the cycling of matter and flow of energy into and out of organisms",
+    "MS-LS1-7": "Food is rearranged through chemical reactions to form new molecules that support growth and release energy",
+    "MS-LS1-8": "Sensory receptors respond to stimuli by sending messages to the brain",
+    "MS-LS2-1": "Effects of resource availability on organisms and populations in an ecosystem",
+    "MS-LS2-2": "Patterns of interactions among organisms across ecosystems",
+    "MS-LS2-3": "Cycling of matter and flow of energy among living and nonliving parts of an ecosystem",
+    "MS-LS2-4": "Changes to physical or biological parts of an ecosystem affect populations",
+    "MS-LS2-5": "Evaluate design solutions for maintaining biodiversity and ecosystem services",
+    "MS-LS3-1": "Mutations to genes may affect proteins and may be harmful, helpful or neutral to the organism",
+    "MS-LS3-2": "Asexual reproduction gives offspring with identical genes; sexual reproduction gives offspring with genetic variation",
+    "MS-LS4-1": "Patterns in the fossil record show the existence, diversity, extinction and change of life forms",
+    "MS-LS4-2": "Anatomical similarities and differences among organisms to infer evolutionary relationships",
+    "MS-LS4-3": "Similarities in embryo development across species",
+    "MS-LS4-4": "Genetic variation of traits in a population increases some individuals' chance of surviving and reproducing",
+    "MS-LS4-5": "Technologies that change the inheritance of desired traits in organisms",
+    "MS-LS4-6": "Natural selection leads to increases and decreases of traits in populations over time",
+    "MS-ESS1-1": "Earth-sun-moon system model of the cyclic patterns of lunar phases, moon phases, eclipses of the sun and moon, and seasons",
+    "MS-ESS1-2": "Role of gravity in the motions within galaxies and the solar system",
+    "MS-ESS1-3": "Scale properties of objects in the solar system",
+    "MS-ESS1-4": "Rock strata are used to organize Earth's 4.6-billion-year history on the geologic time scale",
+    "MS-ESS2-1": "Cycling of Earth's materials and the flow of energy that drives the rock cycle",
+    "MS-ESS2-2": "Geoscience processes have changed Earth's surface at varying time and spatial scales",
+    "MS-ESS2-3": "Fossils, rocks, continental shapes and seafloor structures as evidence of past plate motions",
+    "MS-ESS2-4": "Cycling of water through Earth's systems driven by energy from the sun and gravity: the water cycle, evaporation, condensation, precipitation",
+    "MS-ESS2-5": "Motions and interactions of air masses result in changes in weather conditions",
+    "MS-ESS2-6": "Unequal heating and rotation of the Earth cause patterns of atmospheric and oceanic circulation that determine regional climates",
+    "MS-ESS3-1": "Uneven distributions of Earth's mineral, energy and groundwater resources are the result of past and current geoscience processes",
+    "MS-ESS3-2": "Data on natural hazards to forecast future catastrophic events and inform technologies to lessen their effects",
+    "MS-ESS3-3": "Design a method for monitoring and minimizing a human impact on the environment",
+    "MS-ESS3-4": "Growth in human population and per-capita consumption of natural resources impact Earth's systems",
+    "MS-ESS3-5": "Factors that have caused the rise in global temperatures over the past century",
+    "MS-ETS1-1": "Define the criteria and constraints of a design problem",
+    "MS-ETS1-2": "Evaluate competing design solutions",
+    "MS-ETS1-3": "Analyze data from tests to find the best characteristics of several design solutions",
+    "MS-ETS1-4": "Develop a model to generate data for iterative testing and modification of a proposed object, tool or process"
+  }
+}

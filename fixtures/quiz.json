@@ -1,0 +1,59 @@
+{
+  "type": "quiz",
+  "title": "Forces and Motion Quiz",
+  "grade": 8,
+  "unit": "Energy, Forces, and Motion",
+  "standard": "MS-PS2-2",
+  "topic": "forces and motion",
+  "estimated_minutes": 20,
+  "grading_category": "All Tasks",
+  "items": [
+    {
+      "question": "A cart rolls 30 meters in 10 seconds. What is its average speed?",
+      "choices": ["3 m/s", "20 m/s", "40 m/s", "300 m/s"],
+      "answer": "3 m/s"
+    },
+    {
+      "question": "Two teams pull on a rope with equal force in opposite directions. What happens to the rope?",
+      "choices": ["It moves toward the left team", "It does not move", "It speeds up", "It moves toward the right team"],
+      "answer": "It does not move"
+    },
+    {
+      "question": "Which change would make a soccer ball speed up the most when it is kicked?",
+      "choices": ["Kick it with more force", "Use a heavier ball with the same kick", "Kick it on a muddy field", "Kick it more softly"],
+      "answer": "Kick it with more force"
+    },
+    {
+      "question": "A book sits still on a table. Name two forces acting on the book.",
+      "answer": "Gravity pulls the book down. The table pushes the book up with an equal force."
+    },
+    {
+      "question": "An empty shopping cart and a full shopping cart are pushed with the same force. Which one speeds up more? Explain why.",
+      "answer": "The empty cart speeds up more because it has less mass. The same force changes the motion of a smaller mass more."
+    },
+    {
+      "question": "What is friction, and how does it affect a hockey puck sliding on ice?",
+      "answer": "Friction is a force between two surfaces that works against motion. It slows the puck down until it stops."
+    }
+  ],
+  "rubric": [
+    {
+      "criterion": "Questions 4 to 6",
+      "levels": [
+        "Correct answer explained with force, mass or friction.",
+        "Correct answer with a short or partly correct explanation.",
+        "Correct answer with no explanation, or the explanation has a major error.",
+        "Answer is wrong or missing."
+      ]
+    },
+    {
+      "criterion": "Science vocabulary",
+      "levels": [
+        "Uses force, mass, friction and gravity correctly.",
+        "Uses most terms correctly.",
+        "Uses one or two terms, with errors.",
+        "Does not use science terms."
+      ]
+    }
+  ]
+}

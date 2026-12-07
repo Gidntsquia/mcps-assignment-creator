@@ -1,0 +1,48 @@
+{
+  "type": "worksheet",
+  "title": "The Water Cycle",
+  "grade": 6,
+  "unit": "Atmospheric Phenomenon",
+  "standard": "MS-ESS2-4",
+  "topic": "the water cycle",
+  "estimated_minutes": 20,
+  "grading_category": "Practice/Preparation",
+  "word_bank": ["evaporation", "condensation", "precipitation", "runoff", "transpiration"],
+  "items": [
+    {
+      "question": "What is the main source of energy for the water cycle?",
+      "choices": ["The sun", "The Moon", "Wind", "Heat from inside Earth"],
+      "answer": "The sun"
+    },
+    {
+      "question": "A puddle is gone by the end of a hot afternoon. Which process made the water leave the puddle?",
+      "choices": ["Evaporation", "Condensation", "Precipitation", "Runoff"],
+      "answer": "Evaporation"
+    },
+    {
+      "question": "Water drops form on the outside of a cold glass of lemonade. Where does this water come from?",
+      "answer": "Water vapor in the air cools when it touches the cold glass and condenses into liquid drops."
+    },
+    {
+      "question": "What is the difference between evaporation and condensation?",
+      "answer": "Evaporation is liquid water changing into water vapor. Condensation is water vapor changing back into liquid water."
+    },
+    {
+      "question": "Name two forms of precipitation.",
+      "answer": "Any two of these: rain, snow, sleet, hail."
+    },
+    {
+      "question": "Which force pulls rain down to the ground and makes water flow downhill into streams?",
+      "choices": ["Gravity", "Friction", "Magnetism", "Sunlight"],
+      "answer": "Gravity"
+    },
+    {
+      "question": "How do plants add water vapor to the air?",
+      "answer": "Plants take in water through their roots and give off water vapor through small openings in their leaves. This is transpiration."
+    },
+    {
+      "question": "Sketch a lake, a cloud and a hill. Draw arrows to show how water moves between them and label each arrow with a process.",
+      "answer": "Arrows show evaporation from the lake to the cloud, precipitation from the cloud onto the hill, and runoff from the hill back to the lake."
+    }
+  ]
+}

@@ -1,0 +1,561 @@
+[
+  {
+    "id": "delve",
+    "kind": "word",
+    "pattern": "\\b(?:delve|delves|delved|delving)\\b",
+    "tell": "AI word: delve",
+    "examples": [
+      "delve",
+      "delves",
+      "delved",
+      "delving"
+    ]
+  },
+  {
+    "id": "fascinating",
+    "kind": "word",
+    "pattern": "\\b(?:fascinating|fascinated|fascination)\\b",
+    "tell": "AI word: fascinating",
+    "examples": [
+      "fascinating",
+      "fascinated",
+      "fascination"
+    ]
+  },
+  {
+    "id": "crucial",
+    "kind": "word",
+    "pattern": "\\b(?:crucial|crucially)\\b",
+    "tell": "AI word: crucial",
+    "examples": [
+      "crucial",
+      "crucially"
+    ]
+  },
+  {
+    "id": "vital",
+    "kind": "word",
+    "pattern": "\\b(?:vital|vitally)\\b",
+    "tell": "AI word: vital",
+    "examples": [
+      "vital",
+      "vitally"
+    ]
+  },
+  {
+    "id": "explore",
+    "kind": "word",
+    "pattern": "\\b(?:explore|explores|explored|exploring|exploration)\\b",
+    "tell": "AI word: explore",
+    "examples": [
+      "explore",
+      "explores",
+      "explored",
+      "exploring",
+      "exploration"
+    ]
+  },
+  {
+    "id": "journey",
+    "kind": "word",
+    "pattern": "\\b(?:journey|journeys)\\b",
+    "tell": "AI word: journey",
+    "examples": [
+      "journey",
+      "journeys"
+    ]
+  },
+  {
+    "id": "tapestry",
+    "kind": "word",
+    "pattern": "\\b(?:tapestry|tapestries)\\b",
+    "tell": "AI word: tapestry",
+    "examples": [
+      "tapestry",
+      "tapestries"
+    ]
+  },
+  {
+    "id": "realm",
+    "kind": "word",
+    "pattern": "\\b(?:realm|realms)\\b",
+    "tell": "AI word: realm",
+    "examples": [
+      "realm",
+      "realms"
+    ]
+  },
+  {
+    "id": "embark",
+    "kind": "word",
+    "pattern": "\\b(?:embark|embarks|embarking|embarked)\\b",
+    "tell": "AI word: embark",
+    "examples": [
+      "embark",
+      "embarks",
+      "embarking",
+      "embarked"
+    ]
+  },
+  {
+    "id": "unleash",
+    "kind": "word",
+    "pattern": "\\b(?:unleash|unleashes|unleashing|unleashed)\\b",
+    "tell": "AI word: unleash",
+    "examples": [
+      "unleash",
+      "unleashes",
+      "unleashing",
+      "unleashed"
+    ]
+  },
+  {
+    "id": "unlock",
+    "kind": "word",
+    "pattern": "\\b(?:unlock|unlocks|unlocking)\\b",
+    "tell": "AI word: unlock",
+    "examples": [
+      "unlock",
+      "unlocks",
+      "unlocking"
+    ]
+  },
+  {
+    "id": "unravel",
+    "kind": "word",
+    "pattern": "\\b(?:unravel|unravels|unraveling)\\b",
+    "tell": "AI word: unravel",
+    "examples": [
+      "unravel",
+      "unravels",
+      "unraveling"
+    ]
+  },
+  {
+    "id": "intricate",
+    "kind": "word",
+    "pattern": "\\b(?:intricate|intricately|intricacies)\\b",
+    "tell": "AI word: intricate",
+    "examples": [
+      "intricate",
+      "intricately",
+      "intricacies"
+    ]
+  },
+  {
+    "id": "multifaceted",
+    "kind": "word",
+    "pattern": "\\b(?:multifaceted)\\b",
+    "tell": "AI word: multifaceted",
+    "examples": [
+      "multifaceted"
+    ]
+  },
+  {
+    "id": "pivotal",
+    "kind": "word",
+    "pattern": "\\b(?:pivotal)\\b",
+    "tell": "AI word: pivotal",
+    "examples": [
+      "pivotal"
+    ]
+  },
+  {
+    "id": "harness",
+    "kind": "word",
+    "pattern": "\\b(?:harness|harnesses|harnessing)\\b",
+    "tell": "AI word: harness",
+    "examples": [
+      "harness",
+      "harnesses",
+      "harnessing"
+    ]
+  },
+  {
+    "id": "leverage",
+    "kind": "word",
+    "pattern": "\\b(?:leverage|leverages|leveraging)\\b",
+    "tell": "AI word: leverage",
+    "examples": [
+      "leverage",
+      "leverages",
+      "leveraging"
+    ]
+  },
+  {
+    "id": "foster",
+    "kind": "word",
+    "pattern": "\\b(?:foster|fosters|fostering)\\b",
+    "tell": "AI word: foster",
+    "examples": [
+      "foster",
+      "fosters",
+      "fostering"
+    ]
+  },
+  {
+    "id": "seamless",
+    "kind": "word",
+    "pattern": "\\b(?:seamless|seamlessly)\\b",
+    "tell": "AI word: seamless",
+    "examples": [
+      "seamless",
+      "seamlessly"
+    ]
+  },
+  {
+    "id": "robust",
+    "kind": "word",
+    "pattern": "\\b(?:robust)\\b",
+    "tell": "AI word: robust",
+    "examples": [
+      "robust"
+    ]
+  },
+  {
+    "id": "testament",
+    "kind": "word",
+    "pattern": "\\b(?:testament)\\b",
+    "tell": "AI word: testament",
+    "examples": [
+      "testament"
+    ]
+  },
+  {
+    "id": "showcase",
+    "kind": "word",
+    "pattern": "\\b(?:showcase|showcases|showcasing)\\b",
+    "tell": "AI word: showcase",
+    "examples": [
+      "showcase",
+      "showcases",
+      "showcasing"
+    ]
+  },
+  {
+    "id": "wow-words",
+    "kind": "word",
+    "pattern": "\\b(?:captivating|mesmerizing|intriguing|enthralling|breathtaking|remarkable|astonishing|stunning|amazing|incredible|incredibly|awesome|wonderful|exciting|thrilling)\\b",
+    "tell": "Hype adjective a teacher would not type on a worksheet",
+    "examples": [
+      "captivating",
+      "mesmerizing",
+      "intriguing",
+      "enthralling",
+      "breathtaking",
+      "remarkable",
+      "astonishing",
+      "stunning",
+      "amazing",
+      "incredible",
+      "incredibly",
+      "awesome",
+      "wonderful",
+      "exciting",
+      "thrilling"
+    ]
+  },
+  {
+    "id": "filler-adverbs",
+    "kind": "word",
+    "pattern": "\\b(?:truly|absolutely|essentially|ultimately|undeniably|notably|indeed)\\b",
+    "tell": "Filler adverb",
+    "examples": [
+      "truly",
+      "absolutely",
+      "essentially",
+      "ultimately",
+      "undeniably",
+      "notably",
+      "indeed"
+    ]
+  },
+  {
+    "id": "transitions",
+    "kind": "word",
+    "pattern": "\\b(?:moreover|furthermore|additionally|consequently)\\b",
+    "tell": "Essay transition word on a worksheet",
+    "examples": [
+      "moreover",
+      "furthermore",
+      "additionally",
+      "consequently"
+    ]
+  },
+  {
+    "id": "magic",
+    "kind": "word",
+    "pattern": "\\b(?:magic|magical|superpower|superpowers|superhero|superheroes)\\b",
+    "tell": "Cute framing: magic or superpowers",
+    "examples": [
+      "magic",
+      "magical",
+      "superpower",
+      "superpowers",
+      "superhero",
+      "superheroes"
+    ]
+  },
+  {
+    "id": "fancy-words",
+    "kind": "word",
+    "pattern": "\\b(?:myriad|plethora|bustling|vibrant|symphony|beacon|elevate|empower|nuanced|holistic|paramount|underscore|underscores|endeavor|meticulous|meticulously|comprehensive|engaging|ever-changing|ever-evolving|game-changer|cornerstone|hallmark|interplay)\\b",
+    "tell": "AI vocabulary",
+    "examples": [
+      "myriad",
+      "plethora",
+      "bustling",
+      "vibrant",
+      "symphony",
+      "beacon",
+      "elevate",
+      "empower",
+      "nuanced",
+      "holistic",
+      "paramount",
+      "underscore",
+      "underscores",
+      "endeavor",
+      "meticulous",
+      "meticulously",
+      "comprehensive",
+      "engaging",
+      "ever-changing",
+      "ever-evolving",
+      "game-changer",
+      "cornerstone",
+      "hallmark",
+      "interplay"
+    ]
+  },
+  {
+    "id": "lets",
+    "kind": "phrase",
+    "pattern": "\\blet(?:'|’)s\\b|\\blet us\\b",
+    "tell": "Opener: Let's",
+    "examples": [
+      "Let's",
+      "Let us"
+    ]
+  },
+  {
+    "id": "imagine",
+    "kind": "phrase",
+    "pattern": "\\bimagine\\b|\\bpicture this\\b",
+    "tell": "Opener: Imagine",
+    "examples": [
+      "Imagine",
+      "Picture this"
+    ]
+  },
+  {
+    "id": "ever-wondered",
+    "kind": "phrase",
+    "pattern": "\\b(?:have you )?ever wondered\\b|\\bdid you know\\b|\\bfun fact\\b",
+    "tell": "Opener: Have you ever wondered / Did you know",
+    "examples": [
+      "Have you ever wondered",
+      "Ever wondered",
+      "Did you know",
+      "Fun fact"
+    ]
+  },
+  {
+    "id": "wonders-of",
+    "kind": "phrase",
+    "pattern": "\\bthe (?:beauty|power|magic|wonders?|mysteries|secrets) of\\b|\\bwonders of\\b",
+    "tell": "Grand phrase: the wonders of / the secrets of",
+    "examples": [
+      "the wonders of",
+      "the secrets of",
+      "the power of",
+      "the beauty of"
+    ]
+  },
+  {
+    "id": "dive-into",
+    "kind": "phrase",
+    "pattern": "\\b(?:dive|diving|dives) (?:into|deeper|in)\\b|\\bdeep dive\\b|\\bdig deeper\\b|\\bdeeper understanding\\b",
+    "tell": "AI phrase: dive into / dig deeper",
+    "examples": [
+      "dive into",
+      "deep dive",
+      "dig deeper",
+      "deeper understanding"
+    ]
+  },
+  {
+    "id": "conclusion",
+    "kind": "phrase",
+    "pattern": "\\bin conclusion\\b|\\bin summary\\b|\\bto sum up\\b|\\bto summarize\\b|\\boverall,|\\bkey takeaways?\\b",
+    "tell": "Closer: In conclusion / In summary",
+    "examples": [
+      "In conclusion",
+      "In summary",
+      "To sum up",
+      "Overall,",
+      "key takeaway"
+    ]
+  },
+  {
+    "id": "remember",
+    "kind": "phrase",
+    "pattern": "\\bremember\\b|\\bkeep in mind\\b|\\bdon(?:'|’)?t forget\\b",
+    "tell": "Closer or reminder: Remember,",
+    "examples": [
+      "Remember,",
+      "Keep in mind",
+      "Don't forget"
+    ]
+  },
+  {
+    "id": "cheer",
+    "kind": "phrase",
+    "pattern": "\\bgreat job\\b|\\bgood luck\\b|\\bhave fun\\b|\\byou(?:'|’)?ve got this\\b|\\byou got this\\b|\\bget ready\\b|\\bready to\\b|\\bget creative\\b|\\bchallenge yourself\\b|\\bhappy (?:learning|exploring|experimenting)\\b",
+    "tell": "Encouragement or cheerful tone",
+    "examples": [
+      "Great job",
+      "Good luck",
+      "Have fun",
+      "You've got this",
+      "Get ready",
+      "Ready to",
+      "Get creative",
+      "Challenge yourself"
+    ]
+  },
+  {
+    "id": "scientist-framing",
+    "kind": "phrase",
+    "pattern": "\\b(?:young|budding|future|real|little) scientists?\\b|\\blike a (?:real )?scientist\\b|\\bscientist hat\\b|\\buse your (?:creativity|imagination)\\b",
+    "tell": "Cute framing: young scientists",
+    "examples": [
+      "young scientists",
+      "like a real scientist",
+      "use your imagination"
+    ]
+  },
+  {
+    "id": "plays-a-role",
+    "kind": "phrase",
+    "pattern": "\\bplays? an? (?:key|crucial|vital|important|major|central|significant|essential) role\\b",
+    "tell": "AI phrase: plays a key role",
+    "examples": [
+      "plays a key role",
+      "plays a crucial role",
+      "plays an important role"
+    ]
+  },
+  {
+    "id": "important-to-note",
+    "kind": "phrase",
+    "pattern": "\\bit(?:'|’)?s important to\\b|\\bit is important to\\b|\\bit(?:'|’)?s worth noting\\b|\\bworth noting\\b",
+    "tell": "AI phrase: it's important to note",
+    "examples": [
+      "It's important to note",
+      "It is important to",
+      "worth noting"
+    ]
+  },
+  {
+    "id": "not-just-but",
+    "kind": "phrase",
+    "pattern": "\\bnot (?:just|only|merely|simply) [^.?!;]{1,60}?\\bbut\\b",
+    "tell": "Construction: not just X but Y",
+    "examples": [
+      "not just X but Y",
+      "not only X but also Y"
+    ]
+  },
+  {
+    "id": "whether-you",
+    "kind": "phrase",
+    "pattern": "\\bwhether you(?:'|’)?re\\b|\\bwhether you are\\b|\\bin today(?:'|’)?s\\b",
+    "tell": "AI opener: Whether you're / In today's world",
+    "examples": [
+      "Whether you're",
+      "In today's world"
+    ]
+  },
+  {
+    "id": "heres",
+    "kind": "phrase",
+    "pattern": "\\bhere(?:'|’)s\\b",
+    "tell": "Chatty opener: Here's",
+    "examples": [
+      "Here's"
+    ]
+  },
+  {
+    "id": "chatty-start",
+    "kind": "phrase",
+    "pattern": "^(?:so|now|okay|ok|alright|well),",
+    "tell": "Chatty opener at the start of a field",
+    "examples": [
+      "So,",
+      "Now,",
+      "Okay,",
+      "Well,"
+    ]
+  },
+  {
+    "id": "think-of-it",
+    "kind": "phrase",
+    "pattern": "\\bthink of (?:it|this) as\\b|\\bthink about it\\b",
+    "tell": "Chatty aside: think of it as",
+    "examples": [
+      "Think of it as",
+      "Think about it"
+    ]
+  },
+  {
+    "id": "em-dash",
+    "kind": "punctuation",
+    "pattern": "—|\\s–\\s|--",
+    "tell": "Em dash or spaced en dash",
+    "examples": [
+      "—",
+      " – ",
+      "--"
+    ]
+  },
+  {
+    "id": "exclamation",
+    "kind": "punctuation",
+    "pattern": "!",
+    "tell": "Exclamation mark",
+    "examples": [
+      "!"
+    ]
+  },
+  {
+    "id": "emoji",
+    "kind": "punctuation",
+    "pattern": "\\p{Extended_Pictographic}",
+    "tell": "Emoji",
+    "examples": [
+      "any emoji"
+    ]
+  },
+  {
+    "id": "markdown-bold",
+    "kind": "format",
+    "pattern": "\\*\\*|__|^#{1,6}\\s",
+    "tell": "Markdown bold or heading (bold label then colon bullets)",
+    "examples": [
+      "**bold**",
+      "__bold__",
+      "# heading",
+      "**Label:** text"
+    ]
+  },
+  {
+    "id": "rule-of-three",
+    "kind": "pattern",
+    "pattern": "\\b[a-z]+(?:ful|ous|ive|able|ible)\\b, [a-z]+(?:ful|ous|ive|able|ible)\\b,? and [a-z]+(?:ful|ous|ive|able|ible)\\b",
+    "tell": "Rule of three: list of three adjectives as padding",
+    "examples": [
+      "careful, curious, and creative"
+    ]
+  }
+]

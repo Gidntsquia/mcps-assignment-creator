@@ -1,0 +1,55 @@
+{
+  "type": "cer",
+  "title": "Wolves and Deer",
+  "grade": 7,
+  "unit": "Ecosystems Interactions, Energy, and Dynamics",
+  "standard": "MS-LS2-1",
+  "topic": "deer and wolf populations",
+  "estimated_minutes": 30,
+  "grading_category": "All Tasks",
+  "scenario": "All the wolves in a forest were hunted out by 1930. Scientists then counted the deer and checked the young trees in the forest every 10 years.",
+  "data": {
+    "columns": ["Year", "Number of deer", "Young trees in the forest"],
+    "rows": [
+      ["1930", "2,000", "Many"],
+      ["1940", "6,000", "Some"],
+      ["1950", "11,000", "Few"],
+      ["1960", "4,000", "Very few"]
+    ]
+  },
+  "prompt": "What happened to the deer population after the wolves were gone, and why?",
+  "answer": {
+    "claim": "The deer population grew fast after the wolves were gone, then dropped.",
+    "evidence": "Deer went from 2,000 in 1930 to 11,000 in 1950, then fell to 4,000 in 1960. Young trees went from many to very few.",
+    "reasoning": "Wolves eat deer, so with no wolves more deer lived. The large herd ate most of the young trees, so many deer then died from lack of food."
+  },
+  "rubric": [
+    {
+      "criterion": "Claim",
+      "levels": [
+        "Clear claim that correctly answers the question.",
+        "Claim answers the question but is partly unclear.",
+        "Claim is only partly correct.",
+        "No claim, or the claim does not answer the question."
+      ]
+    },
+    {
+      "criterion": "Evidence",
+      "levels": [
+        "Uses at least two correct numbers or facts from the table.",
+        "Uses one correct number or fact from the table.",
+        "Describes the data in general with no numbers.",
+        "No evidence, or the evidence is not from the data."
+      ]
+    },
+    {
+      "criterion": "Reasoning",
+      "levels": [
+        "Explains how both predators and food supply caused the change.",
+        "Explains predators or food supply, but not both.",
+        "Restates the evidence without a science idea.",
+        "No reasoning given."
+      ]
+    }
+  ]
+}

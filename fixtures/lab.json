@@ -1,0 +1,91 @@
+{
+  "type": "lab",
+  "title": "Potato Cores and Osmosis",
+  "grade": 7,
+  "unit": "Cellular Structure and Processes",
+  "standard": "MS-LS1-2",
+  "topic": "cell membranes",
+  "estimated_minutes": 45,
+  "grading_category": "All Tasks",
+  "question": "How does the amount of salt in water affect the mass of a potato core?",
+  "scenario": "A potato is made of plant cells. Each cell has a cell membrane that lets water move in and out of the cell.",
+  "materials": [
+    "3 potato cores cut to the same length",
+    "3 clear plastic cups",
+    "Tap water",
+    "5% salt water",
+    "10% salt water",
+    "Graduated cylinder",
+    "Electronic balance",
+    "Paper towels",
+    "Timer",
+    "Marker"
+  ],
+  "safety": [
+    "Wear safety goggles.",
+    "Do not eat the potato or taste the salt water.",
+    "Wipe up spills right away.",
+    "Wash your hands when you finish."
+  ],
+  "steps": [
+    "Label the cups 0%, 5% and 10%.",
+    "Pour 100 mL of tap water into the 0% cup.",
+    "Pour 100 mL of each salt water into the cup with the matching label.",
+    "Pat each potato core dry with a paper towel and find its mass. Record each mass in the table.",
+    "Put one potato core in each cup and set the timer for 20 minutes.",
+    "Take each core out, pat it dry and find its mass again. Record each mass in the table.",
+    "Subtract to find the change in mass for each core."
+  ],
+  "data_table": {
+    "columns": ["Cup", "Starting mass (g)", "Ending mass (g)", "Change in mass (g)", "What the core looks and feels like"],
+    "rows": 3
+  },
+  "analysis": [
+    {
+      "question": "Which potato core gained mass? Which cores lost mass?",
+      "answer": "The core in tap water gained mass. The cores in salt water lost mass, and the 10% core lost the most."
+    },
+    {
+      "question": "Use the words cell membrane and water to explain why the core in 10% salt water changed mass.",
+      "answer": "Water moved out of the potato cells, across the cell membrane, into the salt water. The cells lost water, so the core lost mass."
+    },
+    {
+      "question": "Predict what would happen to a core placed in 2% salt water. Use your data to support your answer.",
+      "answer": "It would lose a small amount of mass, less than the 5% core, because the water around it has less salt than the 5% cup."
+    },
+    {
+      "question": "Name one source of error in this lab and how it could change the results.",
+      "answer": "Not drying each core the same way. Extra water left on a core would make its mass look higher than it is."
+    }
+  ],
+  "expected_results": "The tap water core gains a little mass. Both salt water cores lose mass, and the 10% core loses the most.",
+  "rubric": [
+    {
+      "criterion": "Data table",
+      "levels": [
+        "All masses recorded with units and every change in mass is correct.",
+        "All masses recorded, but one change in mass is wrong.",
+        "Some masses are missing or units are left off.",
+        "Table is mostly blank."
+      ]
+    },
+    {
+      "criterion": "Analysis answers",
+      "levels": [
+        "Answers use the data and correctly explain water moving across the cell membrane.",
+        "Answers use the data, but the explanation of water movement has a small error.",
+        "Answers state a result but do not explain it with water movement.",
+        "Answers are missing or do not connect to the lab."
+      ]
+    },
+    {
+      "criterion": "Procedure and safety",
+      "levels": [
+        "Followed every step and safety rule and measured with care.",
+        "Followed most steps, but rushed one measurement.",
+        "Needed reminders to follow the steps or safety rules.",
+        "Did not follow the procedure."
+      ]
+    }
+  ]
+}
